@@ -1,0 +1,901 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Tailwind CSS Admin Dashboard HTML Template</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" sizes="16x16">
+  <!-- Inter font (bundled locally, no CDN) -->
+  <link rel="stylesheet" href="assets/css/lib/inter.css">
+  <!-- Phosphor icon font (bundled locally, no CDN) -->
+  <link rel="stylesheet" href="assets/css/lib/phosphor.css">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="assets/css/remixicon.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="assets/css/lib/dataTables.min.css">
+  <!-- Text Editor css -->
+  <link rel="stylesheet" href="assets/css/lib/editor-katex.min.css">
+  <link rel="stylesheet" href="assets/css/lib/editor.atom-one-dark.min.css">
+  <link rel="stylesheet" href="assets/css/lib/editor.quill.snow.css">
+  <!-- Date picker css -->
+  <link rel="stylesheet" href="assets/css/lib/flatpickr.min.css">
+  <!-- Calendar css -->
+  <link rel="stylesheet" href="assets/css/lib/full-calendar.css">
+  <!-- Vector Map css -->
+  <link rel="stylesheet" href="assets/css/lib/jquery-jvectormap-2.0.5.css">
+  <!-- Popup css -->
+  <link rel="stylesheet" href="assets/css/lib/magnific-popup.css">
+  <!-- Slick Slider css -->
+  <link rel="stylesheet" href="assets/css/lib/slick.css">
+  <!-- prism css -->
+  <link rel="stylesheet" href="assets/css/lib/prism.css">
+  <!-- file upload css -->
+  <link rel="stylesheet" href="assets/css/lib/file-upload.css">
+
+  <link rel="stylesheet" href="assets/css/lib/audioplayer.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-neutral-100 dark:bg-neutral-800 dark:text-white relative z-[1]">
+
+  <h1 class="sr-only">Admina - Admin Dashboard</h1>
+
+  <img src="assets/images/body-bg.png" alt="BG Image" class="absolute top-0 left-0 h-full w-full -z-10 dark:hidden">
+<!-- Mobile open button -->
+<button type="button" class="twin-mobile-toggle" aria-label="Open menu"><i class="ph ph-list"></i></button>
+<div class="twin-backdrop"></div>
+
+<!-- ===================== Twin Sidebar ===================== -->
+<aside class="twin-sidebar" aria-label="Primary navigation">
+
+    <!-- Icon rail -->
+    <div class="twin-rail">
+        <a href="index.html" class="twin-rail__brand" aria-label="Admina home">
+            <img src="assets/images/logo-icon.png" alt="Admina">
+        </a>
+
+        <div class="twin-rail__nav">
+            <button type="button" class="rail-icon active" data-menu="dashboards" aria-label="Dashboards"><i
+                    class="ph ph-house-simple"></i><span class="rail-tip">Dashboards</span></button>
+            <button type="button" class="rail-icon" data-menu="apps" aria-label="Applications"><i
+                    class="ph ph-squares-four"></i><span class="rail-tip">Applications</span></button>
+            <button type="button" class="rail-icon" data-menu="customers" aria-label="Customers"><i
+                    class="ph ph-users-three"></i><span class="rail-tip">Customers</span></button>
+            <button type="button" class="rail-icon" data-menu="products" aria-label="Products"><i
+                    class="ph ph-shopping-bag-open"></i><span class="rail-tip">Products</span></button>
+            <button type="button" class="rail-icon" data-menu="components" aria-label="Components"><i
+                    class="ph ph-cube"></i><span class="rail-tip">Components</span></button>
+            <button type="button" class="rail-icon" data-menu="forms" aria-label="Forms"><i
+                    class="ph ph-note-pencil"></i><span class="rail-tip">Forms</span></button>
+            <button type="button" class="rail-icon" data-menu="tables" aria-label="Tables"><i
+                    class="ph ph-table"></i><span class="rail-tip">Tables</span></button>
+            <button type="button" class="rail-icon" data-menu="charts" aria-label="Charts"><i
+                    class="ph ph-chart-line-up"></i><span class="rail-tip">Charts</span></button>
+            <button type="button" class="rail-icon" data-menu="auth" aria-label="Authentication"><i
+                    class="ph ph-shield-check"></i><span class="rail-tip">Authentication</span></button>
+        </div>
+
+        <div class="twin-rail__bottom">
+            <button type="button" class="rail-icon" data-menu="settings" aria-label="Settings"><i
+                    class="ph ph-gear-six"></i><span class="rail-tip">Settings</span></button>
+        </div>
+    </div>
+
+    <!-- Menu panel -->
+    <div class="twin-panel">
+        <div class="twin-panel__head">
+            <a href="index.html" class="twin-panel__logo" aria-label="Admina">Admina</a>
+        </div>
+
+        <div class="twin-panel__body">
+            <!-- Dashboards -->
+            <ul class="twin-menu active" data-menu="dashboards">
+                <li class=""><a href="index.html"><i class="ph ph-shopping-cart-simple"></i><span>E-commerce</span></a>
+                </li>
+                <li><a href="index-2.html"><i class="ph ph-chart-bar"></i><span>Analytics</span></a></li>
+                <li><a href="index-3.html"><i class="ph ph-currency-btc"></i><span>AI Crypto Trading</span></a></li>
+                <li><a href="index-4.html"><i class="ph ph-chart-pie-slice"></i><span>CRM</span></a></li>
+                <li><a href="index-5.html"><i class="ph ph-headset"></i><span>Help Desk</span></a></li>
+                <li><a href="index-6.html"><i class="ph ph-hand-coins"></i><span>Finance &amp; Banking</span></a></li>
+                <li><a href="index-7.html"><i class="ph ph-chart-line-up"></i><span>Investment</span></a></li>
+                <li><a href="index-8.html"><i class="ph ph-file-text"></i><span>Project Management</span></a></li>
+                <li><a href="index-9.html"><i class="ph ph-currency-eth"></i><span>Crypto</span></a></li>
+                <li><a href="index-10.html"><i class="ph ph-tag"></i><span>Sales</span></a></li>
+                <li><a href="index-11.html"><i class="ph ph-robot"></i><span>NFT</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="apps">
+                <li><a href="email.html"><i class="ph ph-envelope-simple"></i><span>Email</span></a></li>
+                <li><a href="chat-message.html"><i class="ph ph-chats-circle"></i><span>Chat</span></a></li>
+                <li><a href="calendar-main.html"><i class="ph ph-calendar-blank"></i><span>Calendar</span></a></li>
+                <li><a href="kanban.html"><i class="ph ph-kanban"></i><span>Kanban</span></a></li>
+                <li><a href="invoice-list.html"><i class="ph ph-receipt"></i><span>Invoice</span></a></li>
+                <li><a href="wallet.html"><i class="ph ph-wallet"></i><span>Wallet</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="customers">
+                <li><a href="users-list.html"><i class="ph ph-list-bullets"></i><span>Users List</span></a></li>
+                <li><a href="users-grid.html"><i class="ph ph-squares-four"></i><span>Users Grid</span></a></li>
+                <li><a href="add-user.html"><i class="ph ph-user-plus"></i><span>Add User</span></a></li>
+                <li><a href="view-profile.html"><i class="ph ph-user-circle"></i><span>View Profile</span></a></li>
+                <li><a href="users-role-permission.html"><i class="ph ph-shield-check"></i><span>Roles &amp;
+                            Access</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="products">
+                <li><a href="marketplace.html"><i class="ph ph-storefront"></i><span>Marketplace</span></a></li>
+                <li><a href="marketplace-details.html"><i class="ph ph-package"></i><span>Marketplace Details</span></a>
+                </li>
+                <li><a href="pricing.html"><i class="ph ph-tag"></i><span>Pricing</span></a></li>
+                <li><a href="invoice-add.html"><i class="ph ph-receipt"></i><span>Add Invoice</span></a></li>
+                <li><a href="payment-gateway.html"><i class="ph ph-credit-card"></i><span>Payment Gateway</span></a>
+                </li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="components">
+                <li><a href="alert.html"><i class="ph ph-warning-circle"></i><span>Alerts</span></a></li>
+                <li><a href="button.html"><i class="ph ph-cursor-click"></i><span>Buttons</span></a></li>
+                <li><a href="card.html"><i class="ph ph-cards"></i><span>Card</span></a></li>
+                <li><a href="tabs.html"><i class="ph ph-browsers"></i><span>Tabs</span></a></li>
+                <li><a href="badges.html"><i class="ph ph-seal-check"></i><span>Badges</span></a></li>
+                <li><a href="tooltip.html"><i class="ph ph-chat-teardrop-text"></i><span>Tooltip</span></a></li>
+                <li><a href="dropdown.html"><i class="ph ph-caret-circle-down"></i><span>Dropdown</span></a></li>
+                <li><a href="progress.html"><i class="ph ph-spinner-gap"></i><span>Progress</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="forms">
+                <li><a href="form.html"><i class="ph ph-textbox"></i><span>Input Forms</span></a></li>
+                <li><a href="form-layout.html"><i class="ph ph-rows"></i><span>Form Layout</span></a></li>
+                <li><a href="form-validation.html"><i class="ph ph-check-square"></i><span>Form Validation</span></a>
+                </li>
+                <li><a href="wizard.html"><i class="ph ph-steps"></i><span>Form Wizard</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="tables">
+                <li><a href="table-basic.html"><i class="ph ph-table"></i><span>Basic Table</span></a></li>
+                <li><a href="table-data.html"><i class="ph ph-grid-nine"></i><span>Data Table</span></a></li>
+                <li><a href="list.html"><i class="ph ph-list-dashes"></i><span>List</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="charts">
+                <li><a href="line-chart.html"><i class="ph ph-chart-line"></i><span>Line Chart</span></a></li>
+                <li><a href="column-chart.html"><i class="ph ph-chart-bar"></i><span>Column Chart</span></a></li>
+                <li><a href="pie-chart.html"><i class="ph ph-chart-pie"></i><span>Pie Chart</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="auth">
+                <li><a href="sign-in.html"><i class="ph ph-sign-in"></i><span>Sign In</span></a></li>
+                <li><a href="sign-up.html"><i class="ph ph-user-plus"></i><span>Sign Up</span></a></li>
+                <li><a href="forgot-password.html"><i class="ph ph-lock-key"></i><span>Forgot Password</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="settings">
+                <li><a href="company.html"><i class="ph ph-buildings"></i><span>Company</span></a></li>
+                <li><a href="notification.html"><i class="ph ph-bell"></i><span>Notification</span></a></li>
+                <li><a href="theme.html"><i class="ph ph-palette"></i><span>Theme</span></a></li>
+                <li><a href="currencies.html"><i class="ph ph-currency-circle-dollar"></i><span>Currencies</span></a>
+                </li>
+                <li><a href="language.html"><i class="ph ph-translate"></i><span>Languages</span></a></li>
+            </ul>
+        </div>
+
+        <div class="twin-panel__foot">
+            <div class="upgrade-card">
+                <span class="upgrade-card__art"><i class="ph ph-rocket-launch"></i></span>
+                <p class="upgrade-card__text">Upgrade to Pro and unlock advanced features.</p>
+                <a href="javascript:void(0)" class="upgrade-btn">Upgrade PRO</a>
+            </div>
+            <span class="twin-version">v1.0</span>
+        </div>
+    </div>
+</aside>
+<script>
+    (function () {
+        function initTwinSidebar() {
+            var sidebar = document.querySelector(".twin-sidebar");
+            if (!sidebar) return;
+
+            var icons = sidebar.querySelectorAll(".rail-icon[data-menu]");
+            var menus = sidebar.querySelectorAll(".twin-menu");
+            // The collapse button may live outside the sidebar (e.g. in the top
+            // navbar), so query the whole document rather than the sidebar.
+            var collapseBtn = document.querySelector(".twin-collapse");
+            var mobileToggle = document.querySelector(".twin-mobile-toggle");
+            var backdrop = document.querySelector(".twin-backdrop");
+
+            // Switch the visible menu when a rail icon is clicked.
+            icons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var key = btn.getAttribute("data-menu");
+
+                    icons.forEach(function (i) { i.classList.remove("active"); });
+                    menus.forEach(function (m) { m.classList.remove("active"); });
+
+                    btn.classList.add("active");
+                    var menu = sidebar.querySelector('.twin-menu[data-menu="' + key + '"]');
+                    if (menu) menu.classList.add("active");
+
+                    // Always reveal the panel when an icon is clicked.
+                    sidebar.classList.remove("is-collapsed");
+                    document.body.classList.remove("twin-collapsed");
+                });
+            });
+
+            // Collapse / expand the menu panel.
+            if (collapseBtn) {
+                collapseBtn.addEventListener("click", function () {
+                    var collapsed = sidebar.classList.toggle("is-collapsed");
+                    document.body.classList.toggle("twin-collapsed", collapsed);
+                });
+            }
+
+            // Mobile off-canvas.
+            function openMobile() { sidebar.classList.add("is-open"); backdrop.classList.add("show"); }
+            function closeMobile() { sidebar.classList.remove("is-open"); backdrop.classList.remove("show"); }
+            if (mobileToggle) mobileToggle.addEventListener("click", openMobile);
+            if (backdrop) backdrop.addEventListener("click", closeMobile);
+
+            // --- Auto-activate the menu item matching the current page ---
+            // e.g. on index-2.html the "CRM" link (and its rail icon + menu group)
+            // become active automatically.
+            var current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+            if (!current) current = "index.html";
+
+            var activeLink = null;
+            menus.forEach(function (menu) {
+                menu.querySelectorAll("a[href]").forEach(function (a) {
+                    a.parentElement.classList.remove("active");
+                    var href = a.getAttribute("href").split("/").pop().split("?")[0].split("#")[0].toLowerCase();
+                    if (href && href === current) activeLink = a;
+                });
+            });
+
+            if (activeLink) {
+                icons.forEach(function (i) { i.classList.remove("active"); });
+                menus.forEach(function (m) { m.classList.remove("active"); });
+
+                activeLink.parentElement.classList.add("active");
+
+                var parentMenu = activeLink.closest(".twin-menu");
+                if (parentMenu) {
+                    parentMenu.classList.add("active");
+                    var activeIcon = sidebar.querySelector(
+                        '.rail-icon[data-menu="' + parentMenu.getAttribute("data-menu") + '"]'
+                    );
+                    if (activeIcon) activeIcon.classList.add("active");
+                }
+            }
+        }
+
+        // Defer until the DOM is parsed — the collapse button may be defined
+        // later in the document (e.g. inside the navbar partial).
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initTwinSidebar);
+        } else {
+            initTwinSidebar();
+        }
+    })();
+</script>
+
+<main class="dashboard-main">
+  <div class="navbar-header border-b border-neutral-200 dark:border-neutral-600">
+  <div class="flex items-center justify-between gap-4">
+    <!-- ===== Left ===== -->
+    <div class="flex items-center gap-4">
+      <!-- Sidebar collapse toggle (desktop) — plain back-arrow icon -->
+      <button
+        type="button"
+        class="twin-collapse hidden items-center justify-center text-neutral-700 transition-colors hover:text-primary-600 xl:flex dark:text-neutral-300"
+        aria-label="Toggle sidebar"
+      >
+        <iconify-icon icon="ph:arrow-arc-left" class="text-2xl"></iconify-icon>
+      </button>
+
+      <!-- Search -->
+      <form class="relative hidden lg:block">
+        <input
+          type="text"
+          name="search"
+          placeholder="Search"
+          class="h-11 w-[24.25rem] rounded-full border border-neutral-200 bg-white ps-5 pe-14 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary-600 focus:outline-none dark:border-neutral-600 dark:bg-neutral-700 dark:text-white">
+        <button
+          type="submit"
+          class="absolute end-1.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-primary-600 text-white hover:bg-primary-700"
+          aria-label="Search"
+        >
+          <iconify-icon icon="ion:search-outline" class="text-base"></iconify-icon>
+        </button>
+      </form>
+    </div>
+
+    <!-- ===== Right ===== -->
+    <div class="flex items-center gap-3">
+      <!-- Chat / Message Dropdown -->
+      <button
+        data-dropdown-toggle="dropdownMessage"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        type="button"
+        aria-label="Messages"
+      >
+        <iconify-icon icon="ph:chat-circle-dots" class="text-xl"></iconify-icon>
+      </button>
+      <div
+        id="dropdownMessage"
+        class="z-10 hidden w-full max-w-[394px] overflow-hidden rounded-2xl bg-white shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="m-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+            Message
+          </h2>
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-white font-bold text-primary-600 dark:bg-neutral-600 dark:text-primary-500"
+            >05</span
+          >
+        </div>
+        <div class="scroll-sm !border-t-0">
+          <div class="max-h-[400px] overflow-y-auto">
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-3.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Robiul Hasan</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-4.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Kathryn Murphy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-5.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Kathryn Murphy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+          </div>
+          <div class="px-4 py-3 text-center">
+            <a
+              href="javascript:void(0)"
+              class="text-center font-semibold text-primary-600 hover:underline dark:text-primary-500"
+              >See All Message
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Theme Toggle -->
+      <button
+        type="button"
+        id="theme-toggle"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        aria-label="Toggle theme"
+      >
+        <span id="theme-toggle-dark-icon" class="hidden">
+          <i class="ri-moon-line text-xl"></i>
+        </span>
+        <span id="theme-toggle-light-icon" class="hidden">
+          <i class="ri-sun-line text-xl"></i>
+        </span>
+      </button>
+
+      <!-- Notification Dropdown -->
+      <div class="relative">
+        <button
+          data-dropdown-toggle="dropdownNotification"
+          class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+          type="button"
+          aria-label="Notifications"
+        >
+          <iconify-icon icon="iconoir:bell" class="text-xl"></iconify-icon>
+        </button>
+        <span
+          class="pointer-events-none absolute -end-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-white bg-danger-600 text-[10px] font-bold text-white dark:border-dark-2"
+          >2</span
+        >
+      </div>
+      <div
+        id="dropdownNotification"
+        class="z-10 hidden w-full max-w-[394px] overflow-hidden rounded-2xl bg-white shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="m-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+            Notification
+          </h2>
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-white font-bold text-primary-600 dark:bg-neutral-600 dark:text-primary-500"
+            >05</span
+          >
+        </div>
+        <div class="scroll-sm !border-t-0">
+          <div class="max-h-[400px] overflow-y-auto">
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-success-200 text-success-600 dark:bg-success-600/25 dark:text-success-500"
+                >
+                  <iconify-icon icon="bitcoin-icons:verify-outline" class="text-2xl"></iconify-icon>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Congratulations</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    Your profile has been Verified. Your profile has been Verified
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-4.png"
+                    alt="Joseph image">
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Ronald Richards</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    You can stitch between artboards
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-600 dark:bg-primary-600/25 dark:text-primary-500"
+                >
+                  AM
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Arlene McCoy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    Invite you to prototyping
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+          </div>
+          <div class="px-4 py-3 text-center">
+            <a
+              href="javascript:void(0)"
+              class="text-center font-semibold text-primary-600 hover:underline dark:text-primary-500"
+              >See All Notification
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <a
+        href="company.html"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        aria-label="Settings"
+      >
+        <iconify-icon icon="solar:settings-linear" class="text-xl"></iconify-icon>
+      </a>
+
+      <!-- Profile Dropdown -->
+      <button
+        data-dropdown-toggle="dropdownProfile"
+        class="flex items-center gap-2.5"
+        type="button"
+      >
+        <img
+          src="assets/images/user.png"
+          alt="image"
+          class="h-11 w-11 rounded-full object-cover">
+        <span class="hidden text-start leading-tight md:block">
+          <span class="block text-sm font-semibold text-neutral-900 dark:text-white">Robert Fox</span>
+          <span class="block text-xs text-neutral-500 dark:text-neutral-400">Admin</span>
+        </span>
+        <iconify-icon
+          icon="lucide:chevron-down"
+          class="hidden text-lg text-neutral-500 dark:text-neutral-400 md:inline-block"
+        ></iconify-icon>
+      </button>
+      <div
+        id="dropdownProfile"
+        class="dropdown-menu-sm z-10 hidden rounded-lg bg-white p-3 shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="mb-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <div>
+            <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+              Robert Fox
+            </h2>
+            <span class="text-neutral-500 dark:text-neutral-400">Admin</span>
+          </div>
+          <button type="button" class="hover:text-danger-600 dark:text-white">
+            <iconify-icon icon="radix-icons:cross-1" class="icon text-xl"></iconify-icon>
+          </button>
+        </div>
+
+        <div class="scroll-sm max-h-[400px] overflow-y-auto pe-2">
+          <ul class="flex flex-col">
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="view-profile.html"
+              >
+                <iconify-icon icon="solar:user-linear" class="icon text-xl"></iconify-icon>
+                My Profile</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="email.html"
+              >
+                <iconify-icon icon="tabler:message-check" class="icon text-xl"></iconify-icon>
+                Inbox</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="company.html"
+              >
+                <iconify-icon icon="icon-park-outline:setting-two" class="icon text-xl"></iconify-icon>
+                Setting</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-danger-600 dark:text-white"
+                href="javascript:void(0)"
+              >
+                <iconify-icon icon="lucide:power" class="icon text-xl"></iconify-icon>
+                Log Out</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div class="dashboard-main-body">
+
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+  <h2 class="h6 font-semibold mb-0 dark:text-white">Invoice List</h2>
+  <ul class="flex items-center gap-[6px]">
+    <li class="font-medium">
+      <a href="index.html" class="flex items-center gap-2 text-neutral-600 hover:text-primary-600 dark:text-white dark:hover:text-primary-600">
+        <iconify-icon icon="solar:home-smile-angle-outline" class="icon text-lg"></iconify-icon>
+        Dashboard
+      </a>
+    </li>
+    <li class="text-neutral-600 dark:text-white">-</li>
+    <li class="text-neutral-600 font-medium dark:text-white">Invoice List</li>
+  </ul>
+</div>
+    
+    <div class="card border-0">
+      <div class="card-header">
+        <div class="flex flex-wrap items-center justify-end gap-2">
+          <button type="button" class="btn btn-sm btn-primary-600 rounded-lg inline-flex items-center gap-1">
+            <iconify-icon icon="simple-line-icons:check" class="text-xl"></iconify-icon>
+            Save
+          </button>
+        </div>
+      </div>
+      <div class="card-body py-[60px]">
+        <div class="grid grid-cols-1" id="invoice">
+          <div class="max-w-[1174px] mx-auto w-full">
+            <div class="shadow-4 border border-neutral-200 dark:border-neutral-600 rounded-lg">
+              <div class="p-5 border-b border-neutral-200 dark:border-neutral-600">
+                <div class="flex flex-wrap justify-between gap-4">
+                  <div class="">
+                    <h2 class="text-xl">Invoice #3492</h2>
+                    <p class="mb-1 text-sm">Date Issued: <span class="editable underline">25/08/2020</span> <span class="text-success-600 dark:text-success-500"><iconify-icon icon="mage:edit"></iconify-icon></span></p>
+                    <p class="mb-0 text-sm">Date Due: <span class="editable underline">29/08/2020</span> <span class="text-success-600 dark:text-success-500"><iconify-icon icon="mage:edit"></iconify-icon></span></p>
+                  </div>
+                  <div class="">
+                    <img src="assets/images/logo.png" alt="image" class="mb-2">
+                    <p class="mb-1 text-sm">4517 Washington Ave. Manchester, Kentucky 39495</p>
+                    <p class="mb-0 text-sm">random@gmail.com, +1 543 2198</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="py-7 px-5">
+                <div class="flex flex-wrap justify-between align-items-end gap-3">
+                  <div>
+                    <h2 class="text-base">Issus For:</h2>
+                    <table class="text-sm text-secondary-light">
+                      <tbody>
+                        <tr>
+                          <td>Name</td>
+                          <td class="ps-2">: <span class="editable underline">Will Marthas</span> <span class="text-success-600 dark:text-success-500"><iconify-icon icon="mage:edit"></iconify-icon></span></td>
+                        </tr>
+                        <tr>
+                          <td>Address</td>
+                          <td class="ps-2">: <span class="editable underline">4517 Washington Ave.USA</span> <span class="text-success-600 dark:text-success-500"><iconify-icon icon="mage:edit"></iconify-icon></span></td>
+                        </tr>
+                        <tr>
+                          <td>Phone number</td>
+                          <td class="ps-2">: <span class="editable underline">+1 543 2198</span> <span class="text-success-600 dark:text-success-500"><iconify-icon icon="mage:edit"></iconify-icon></span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div>
+                    <table class="text-sm text-secondary-light">
+                      <tbody>
+                        <tr>
+                          <td>Issus Date</td>
+                          <td class="ps-2">:25 Jan 2026</td>
+                        </tr>
+                        <tr>
+                          <td>Order ID</td>
+                          <td class="ps-2">:#653214</td>
+                        </tr>
+                        <tr>
+                          <td>Shipment ID</td>
+                          <td class="ps-2">:#965215</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <div class="mt-6">
+                  <div class="table-responsive scroll-sm">
+                    <table class="table bordered-table text-sm" id="invoice-table">
+                      <thead>
+                        <tr>
+                          <th scope="col" class="text-sm">SL.</th>
+                          <th scope="col" class="text-sm">Items</th>
+                          <th scope="col" class="text-sm">Qty</th>
+                          <th scope="col" class="text-sm">Units</th>
+                          <th scope="col" class="text-sm">Unit Price</th>
+                          <th scope="col" class="text-sm">Price</th>
+                          <th scope="col" class="text-center text-sm">Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>01</td>
+                          <td>Apple's Shoes</td>
+                          <td>5</td>
+                          <td>PC</td>
+                          <td>$200</td>
+                          <td>$1000.00</td>
+                          <td class="text-center">
+                            <button type="button" class="remove-row"><iconify-icon icon="ic:twotone-close" class="text-danger-600 text-xl dark:text-danger-500"></iconify-icon></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>02</td>
+                          <td>Apple's Shoes</td>
+                          <td>5</td>
+                          <td>PC</td>
+                          <td>$200</td>
+                          <td>$1000.00</td>
+                          <td class="text-center">
+                            <button type="button" class="remove-row"><iconify-icon icon="ic:twotone-close" class="text-danger-600 text-xl dark:text-danger-500"></iconify-icon></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>03</td>
+                          <td>Apple's Shoes</td>
+                          <td>5</td>
+                          <td>PC</td>
+                          <td>$200</td>
+                          <td>$1000.00</td>
+                          <td class="text-center">
+                            <button type="button" class="remove-row"><iconify-icon icon="ic:twotone-close" class="text-danger-600 text-xl dark:text-danger-500"></iconify-icon></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>04</td>
+                          <td>Apple's Shoes</td>
+                          <td>5</td>
+                          <td>PC</td>
+                          <td>$200</td>
+                          <td>$1000.00</td>
+                          <td class="text-center">
+                            <button type="button" class="remove-row"><iconify-icon icon="ic:twotone-close" class="text-danger-600 text-xl dark:text-danger-500"></iconify-icon></button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  
+                  <div>
+                    <button type="button" id="addRow" class="btn btn-sm btn-primary-600 rounded-lg inline-flex items-center gap-1 mt-6">
+                      <iconify-icon icon="simple-line-icons:plus" class="text-xl"></iconify-icon>
+                      Add New
+                    </button>
+                  </div>   
+
+                  <div class="flex flex-wrap justify-between gap-3 mt-6">
+                    <div>
+                      <p class="text-sm mb-0"><span class="text-neutral-600 dark:text-neutral-200 font-semibold">Sales By:</span> Jammal</p>
+                      <p class="text-sm mb-0">Thanks for your business</p>
+                    </div>
+                    <div>
+                      <table class="text-sm">
+                        <tbody>
+                          <tr>
+                            <td class="pe-[64px]">Subtotal:</td>
+                            <td class="ps-6">
+                              <span class="text-neutral-600 dark:text-neutral-200 font-semibold">$4000.00</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="pe-[64px]">Discount:</td>
+                            <td class="ps-6">
+                              <span class="text-neutral-600 dark:text-neutral-200 font-semibold">$0.00</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="pe-[64px] border-b border-neutral-200 dark:border-neutral-600 pb-4">Tax:</td>
+                            <td class="ps-6 border-b border-neutral-200 dark:border-neutral-600 pb-4">
+                              <span class="text-neutral-600 dark:text-neutral-200 font-semibold">0.00</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="pe-[64px] pt-4">
+                              <span class="text-neutral-600 dark:text-neutral-200 font-semibold">Total:</span>
+                            </td>
+                            <td class="ps-6 pt-4">
+                              <span class="text-neutral-600 dark:text-neutral-200 font-semibold">$1690</span>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-16">
+                  <p class="text-center text-secondary-light text-sm font-semibold">Thank you for your purchase!</p>
+                </div>
+
+                <div class="flex flex-wrap justify-between align-items-end mt-16">
+                  <div class="text-sm border-t border-neutral-200 dark:border-neutral-600 inline-block px-3">Signature of Customer</div>
+                  <div class="text-sm border-t border-neutral-200 dark:border-neutral-600 inline-block px-3">Signature of Authorized</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <footer class="d-footer">
+  <div class="flex items-center justify-between gap-3 flex-wrap">
+    <p class="mb-0 text-neutral-600">&copy; 2026 Admina. All Rights Reserved.</p>
+    <p class="mb-0">Made by <span class="text-primary-600 dark:text-primary-600">Admina</span></p>
+  </div>
+</footer>
+</main>
+  
+  <!-- jQuery library js -->
+  <script src="assets/js/lib/jquery-3.7.1.min.js"></script>
+  <!-- Apex Chart js -->
+  <script src="assets/js/lib/apexcharts.min.js"></script>
+  <!-- Data Table js -->
+  <script src="assets/js/lib/simple-datatables.min.js"></script>
+  <!-- Iconify Font js -->
+  <script src="assets/js/lib/iconify-icon.min.js"></script>
+  <!-- Iconify offline bundle (registers all used icons locally, no API/CDN) -->
+  <script src="assets/js/lib/iconify-bundle.js"></script>
+  <!-- jQuery UI js -->
+  <script src="assets/js/lib/jquery-ui.min.js"></script>
+  <!-- Vector Map js -->
+  <script src="assets/js/lib/jquery-jvectormap-2.0.5.min.js"></script>
+  <script src="assets/js/lib/jquery-jvectormap-world-mill-en.js"></script>
+  <!-- Popup js -->
+  <script src="assets/js/lib/magnifc-popup.min.js"></script>
+  <!-- Slick Slider js -->
+  <script src="assets/js/lib/slick.min.js"></script>
+  <!-- prism js -->
+  <script src="assets/js/lib/prism.js"></script>
+  <!-- file upload js -->
+  <script src="assets/js/lib/file-upload.js"></script>
+  <!-- audio player -->
+  <script src="assets/js/lib/audioplayer.js"></script>
+  
+  <script src="assets/js/flowbite.min.js"></script>
+  <!-- main js -->
+  <script src="assets/js/app.js"></script>
+<script src="assets/js/invoice.js"></script>
+</body>
+</html>

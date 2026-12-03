@@ -1,0 +1,1771 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Tailwind CSS Admin Dashboard HTML Template</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" sizes="16x16">
+  <!-- Inter font (bundled locally, no CDN) -->
+  <link rel="stylesheet" href="assets/css/lib/inter.css">
+  <!-- Phosphor icon font (bundled locally, no CDN) -->
+  <link rel="stylesheet" href="assets/css/lib/phosphor.css">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="assets/css/remixicon.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="assets/css/lib/dataTables.min.css">
+  <!-- Text Editor css -->
+  <link rel="stylesheet" href="assets/css/lib/editor-katex.min.css">
+  <link rel="stylesheet" href="assets/css/lib/editor.atom-one-dark.min.css">
+  <link rel="stylesheet" href="assets/css/lib/editor.quill.snow.css">
+  <!-- Date picker css -->
+  <link rel="stylesheet" href="assets/css/lib/flatpickr.min.css">
+  <!-- Calendar css -->
+  <link rel="stylesheet" href="assets/css/lib/full-calendar.css">
+  <!-- Vector Map css -->
+  <link rel="stylesheet" href="assets/css/lib/jquery-jvectormap-2.0.5.css">
+  <!-- Popup css -->
+  <link rel="stylesheet" href="assets/css/lib/magnific-popup.css">
+  <!-- Slick Slider css -->
+  <link rel="stylesheet" href="assets/css/lib/slick.css">
+  <!-- prism css -->
+  <link rel="stylesheet" href="assets/css/lib/prism.css">
+  <!-- file upload css -->
+  <link rel="stylesheet" href="assets/css/lib/file-upload.css">
+
+  <link rel="stylesheet" href="assets/css/lib/audioplayer.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-neutral-100 dark:bg-neutral-800 dark:text-white relative z-[1]">
+
+  <h1 class="sr-only">Admina - Admin Dashboard</h1>
+
+  <img src="assets/images/body-bg.png" alt="BG Image" class="absolute top-0 left-0 h-full w-full -z-10 dark:hidden">
+<!-- Mobile open button -->
+<button type="button" class="twin-mobile-toggle" aria-label="Open menu"><i class="ph ph-list"></i></button>
+<div class="twin-backdrop"></div>
+
+<!-- ===================== Twin Sidebar ===================== -->
+<aside class="twin-sidebar" aria-label="Primary navigation">
+
+    <!-- Icon rail -->
+    <div class="twin-rail">
+        <a href="index.html" class="twin-rail__brand" aria-label="Admina home">
+            <img src="assets/images/logo-icon.png" alt="Admina">
+        </a>
+
+        <div class="twin-rail__nav">
+            <button type="button" class="rail-icon active" data-menu="dashboards" aria-label="Dashboards"><i
+                    class="ph ph-house-simple"></i><span class="rail-tip">Dashboards</span></button>
+            <button type="button" class="rail-icon" data-menu="apps" aria-label="Applications"><i
+                    class="ph ph-squares-four"></i><span class="rail-tip">Applications</span></button>
+            <button type="button" class="rail-icon" data-menu="customers" aria-label="Customers"><i
+                    class="ph ph-users-three"></i><span class="rail-tip">Customers</span></button>
+            <button type="button" class="rail-icon" data-menu="products" aria-label="Products"><i
+                    class="ph ph-shopping-bag-open"></i><span class="rail-tip">Products</span></button>
+            <button type="button" class="rail-icon" data-menu="components" aria-label="Components"><i
+                    class="ph ph-cube"></i><span class="rail-tip">Components</span></button>
+            <button type="button" class="rail-icon" data-menu="forms" aria-label="Forms"><i
+                    class="ph ph-note-pencil"></i><span class="rail-tip">Forms</span></button>
+            <button type="button" class="rail-icon" data-menu="tables" aria-label="Tables"><i
+                    class="ph ph-table"></i><span class="rail-tip">Tables</span></button>
+            <button type="button" class="rail-icon" data-menu="charts" aria-label="Charts"><i
+                    class="ph ph-chart-line-up"></i><span class="rail-tip">Charts</span></button>
+            <button type="button" class="rail-icon" data-menu="auth" aria-label="Authentication"><i
+                    class="ph ph-shield-check"></i><span class="rail-tip">Authentication</span></button>
+        </div>
+
+        <div class="twin-rail__bottom">
+            <button type="button" class="rail-icon" data-menu="settings" aria-label="Settings"><i
+                    class="ph ph-gear-six"></i><span class="rail-tip">Settings</span></button>
+        </div>
+    </div>
+
+    <!-- Menu panel -->
+    <div class="twin-panel">
+        <div class="twin-panel__head">
+            <a href="index.html" class="twin-panel__logo" aria-label="Admina">Admina</a>
+        </div>
+
+        <div class="twin-panel__body">
+            <!-- Dashboards -->
+            <ul class="twin-menu active" data-menu="dashboards">
+                <li class=""><a href="index.html"><i class="ph ph-shopping-cart-simple"></i><span>E-commerce</span></a>
+                </li>
+                <li><a href="index-2.html"><i class="ph ph-chart-bar"></i><span>Analytics</span></a></li>
+                <li><a href="index-3.html"><i class="ph ph-currency-btc"></i><span>AI Crypto Trading</span></a></li>
+                <li><a href="index-4.html"><i class="ph ph-chart-pie-slice"></i><span>CRM</span></a></li>
+                <li><a href="index-5.html"><i class="ph ph-headset"></i><span>Help Desk</span></a></li>
+                <li><a href="index-6.html"><i class="ph ph-hand-coins"></i><span>Finance &amp; Banking</span></a></li>
+                <li><a href="index-7.html"><i class="ph ph-chart-line-up"></i><span>Investment</span></a></li>
+                <li><a href="index-8.html"><i class="ph ph-file-text"></i><span>Project Management</span></a></li>
+                <li><a href="index-9.html"><i class="ph ph-currency-eth"></i><span>Crypto</span></a></li>
+                <li><a href="index-10.html"><i class="ph ph-tag"></i><span>Sales</span></a></li>
+                <li><a href="index-11.html"><i class="ph ph-robot"></i><span>NFT</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="apps">
+                <li><a href="email.html"><i class="ph ph-envelope-simple"></i><span>Email</span></a></li>
+                <li><a href="chat-message.html"><i class="ph ph-chats-circle"></i><span>Chat</span></a></li>
+                <li><a href="calendar-main.html"><i class="ph ph-calendar-blank"></i><span>Calendar</span></a></li>
+                <li><a href="kanban.html"><i class="ph ph-kanban"></i><span>Kanban</span></a></li>
+                <li><a href="invoice-list.html"><i class="ph ph-receipt"></i><span>Invoice</span></a></li>
+                <li><a href="wallet.html"><i class="ph ph-wallet"></i><span>Wallet</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="customers">
+                <li><a href="users-list.html"><i class="ph ph-list-bullets"></i><span>Users List</span></a></li>
+                <li><a href="users-grid.html"><i class="ph ph-squares-four"></i><span>Users Grid</span></a></li>
+                <li><a href="add-user.html"><i class="ph ph-user-plus"></i><span>Add User</span></a></li>
+                <li><a href="view-profile.html"><i class="ph ph-user-circle"></i><span>View Profile</span></a></li>
+                <li><a href="users-role-permission.html"><i class="ph ph-shield-check"></i><span>Roles &amp;
+                            Access</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="products">
+                <li><a href="marketplace.html"><i class="ph ph-storefront"></i><span>Marketplace</span></a></li>
+                <li><a href="marketplace-details.html"><i class="ph ph-package"></i><span>Marketplace Details</span></a>
+                </li>
+                <li><a href="pricing.html"><i class="ph ph-tag"></i><span>Pricing</span></a></li>
+                <li><a href="invoice-add.html"><i class="ph ph-receipt"></i><span>Add Invoice</span></a></li>
+                <li><a href="payment-gateway.html"><i class="ph ph-credit-card"></i><span>Payment Gateway</span></a>
+                </li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="components">
+                <li><a href="alert.html"><i class="ph ph-warning-circle"></i><span>Alerts</span></a></li>
+                <li><a href="button.html"><i class="ph ph-cursor-click"></i><span>Buttons</span></a></li>
+                <li><a href="card.html"><i class="ph ph-cards"></i><span>Card</span></a></li>
+                <li><a href="tabs.html"><i class="ph ph-browsers"></i><span>Tabs</span></a></li>
+                <li><a href="badges.html"><i class="ph ph-seal-check"></i><span>Badges</span></a></li>
+                <li><a href="tooltip.html"><i class="ph ph-chat-teardrop-text"></i><span>Tooltip</span></a></li>
+                <li><a href="dropdown.html"><i class="ph ph-caret-circle-down"></i><span>Dropdown</span></a></li>
+                <li><a href="progress.html"><i class="ph ph-spinner-gap"></i><span>Progress</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="forms">
+                <li><a href="form.html"><i class="ph ph-textbox"></i><span>Input Forms</span></a></li>
+                <li><a href="form-layout.html"><i class="ph ph-rows"></i><span>Form Layout</span></a></li>
+                <li><a href="form-validation.html"><i class="ph ph-check-square"></i><span>Form Validation</span></a>
+                </li>
+                <li><a href="wizard.html"><i class="ph ph-steps"></i><span>Form Wizard</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="tables">
+                <li><a href="table-basic.html"><i class="ph ph-table"></i><span>Basic Table</span></a></li>
+                <li><a href="table-data.html"><i class="ph ph-grid-nine"></i><span>Data Table</span></a></li>
+                <li><a href="list.html"><i class="ph ph-list-dashes"></i><span>List</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="charts">
+                <li><a href="line-chart.html"><i class="ph ph-chart-line"></i><span>Line Chart</span></a></li>
+                <li><a href="column-chart.html"><i class="ph ph-chart-bar"></i><span>Column Chart</span></a></li>
+                <li><a href="pie-chart.html"><i class="ph ph-chart-pie"></i><span>Pie Chart</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="auth">
+                <li><a href="sign-in.html"><i class="ph ph-sign-in"></i><span>Sign In</span></a></li>
+                <li><a href="sign-up.html"><i class="ph ph-user-plus"></i><span>Sign Up</span></a></li>
+                <li><a href="forgot-password.html"><i class="ph ph-lock-key"></i><span>Forgot Password</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="settings">
+                <li><a href="company.html"><i class="ph ph-buildings"></i><span>Company</span></a></li>
+                <li><a href="notification.html"><i class="ph ph-bell"></i><span>Notification</span></a></li>
+                <li><a href="theme.html"><i class="ph ph-palette"></i><span>Theme</span></a></li>
+                <li><a href="currencies.html"><i class="ph ph-currency-circle-dollar"></i><span>Currencies</span></a>
+                </li>
+                <li><a href="language.html"><i class="ph ph-translate"></i><span>Languages</span></a></li>
+            </ul>
+        </div>
+
+        <div class="twin-panel__foot">
+            <div class="upgrade-card">
+                <span class="upgrade-card__art"><i class="ph ph-rocket-launch"></i></span>
+                <p class="upgrade-card__text">Upgrade to Pro and unlock advanced features.</p>
+                <a href="javascript:void(0)" class="upgrade-btn">Upgrade PRO</a>
+            </div>
+            <span class="twin-version">v1.0</span>
+        </div>
+    </div>
+</aside>
+<script>
+    (function () {
+        function initTwinSidebar() {
+            var sidebar = document.querySelector(".twin-sidebar");
+            if (!sidebar) return;
+
+            var icons = sidebar.querySelectorAll(".rail-icon[data-menu]");
+            var menus = sidebar.querySelectorAll(".twin-menu");
+            // The collapse button may live outside the sidebar (e.g. in the top
+            // navbar), so query the whole document rather than the sidebar.
+            var collapseBtn = document.querySelector(".twin-collapse");
+            var mobileToggle = document.querySelector(".twin-mobile-toggle");
+            var backdrop = document.querySelector(".twin-backdrop");
+
+            // Switch the visible menu when a rail icon is clicked.
+            icons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var key = btn.getAttribute("data-menu");
+
+                    icons.forEach(function (i) { i.classList.remove("active"); });
+                    menus.forEach(function (m) { m.classList.remove("active"); });
+
+                    btn.classList.add("active");
+                    var menu = sidebar.querySelector('.twin-menu[data-menu="' + key + '"]');
+                    if (menu) menu.classList.add("active");
+
+                    // Always reveal the panel when an icon is clicked.
+                    sidebar.classList.remove("is-collapsed");
+                    document.body.classList.remove("twin-collapsed");
+                });
+            });
+
+            // Collapse / expand the menu panel.
+            if (collapseBtn) {
+                collapseBtn.addEventListener("click", function () {
+                    var collapsed = sidebar.classList.toggle("is-collapsed");
+                    document.body.classList.toggle("twin-collapsed", collapsed);
+                });
+            }
+
+            // Mobile off-canvas.
+            function openMobile() { sidebar.classList.add("is-open"); backdrop.classList.add("show"); }
+            function closeMobile() { sidebar.classList.remove("is-open"); backdrop.classList.remove("show"); }
+            if (mobileToggle) mobileToggle.addEventListener("click", openMobile);
+            if (backdrop) backdrop.addEventListener("click", closeMobile);
+
+            // --- Auto-activate the menu item matching the current page ---
+            // e.g. on index-2.html the "CRM" link (and its rail icon + menu group)
+            // become active automatically.
+            var current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+            if (!current) current = "index.html";
+
+            var activeLink = null;
+            menus.forEach(function (menu) {
+                menu.querySelectorAll("a[href]").forEach(function (a) {
+                    a.parentElement.classList.remove("active");
+                    var href = a.getAttribute("href").split("/").pop().split("?")[0].split("#")[0].toLowerCase();
+                    if (href && href === current) activeLink = a;
+                });
+            });
+
+            if (activeLink) {
+                icons.forEach(function (i) { i.classList.remove("active"); });
+                menus.forEach(function (m) { m.classList.remove("active"); });
+
+                activeLink.parentElement.classList.add("active");
+
+                var parentMenu = activeLink.closest(".twin-menu");
+                if (parentMenu) {
+                    parentMenu.classList.add("active");
+                    var activeIcon = sidebar.querySelector(
+                        '.rail-icon[data-menu="' + parentMenu.getAttribute("data-menu") + '"]'
+                    );
+                    if (activeIcon) activeIcon.classList.add("active");
+                }
+            }
+        }
+
+        // Defer until the DOM is parsed — the collapse button may be defined
+        // later in the document (e.g. inside the navbar partial).
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initTwinSidebar);
+        } else {
+            initTwinSidebar();
+        }
+    })();
+</script>
+
+<main class="dashboard-main">
+  <div class="navbar-header border-b border-neutral-200 dark:border-neutral-600">
+  <div class="flex items-center justify-between gap-4">
+    <!-- ===== Left ===== -->
+    <div class="flex items-center gap-4">
+      <!-- Sidebar collapse toggle (desktop) — plain back-arrow icon -->
+      <button
+        type="button"
+        class="twin-collapse hidden items-center justify-center text-neutral-700 transition-colors hover:text-primary-600 xl:flex dark:text-neutral-300"
+        aria-label="Toggle sidebar"
+      >
+        <iconify-icon icon="ph:arrow-arc-left" class="text-2xl"></iconify-icon>
+      </button>
+
+      <!-- Search -->
+      <form class="relative hidden lg:block">
+        <input
+          type="text"
+          name="search"
+          placeholder="Search"
+          class="h-11 w-[24.25rem] rounded-full border border-neutral-200 bg-white ps-5 pe-14 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary-600 focus:outline-none dark:border-neutral-600 dark:bg-neutral-700 dark:text-white">
+        <button
+          type="submit"
+          class="absolute end-1.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-primary-600 text-white hover:bg-primary-700"
+          aria-label="Search"
+        >
+          <iconify-icon icon="ion:search-outline" class="text-base"></iconify-icon>
+        </button>
+      </form>
+    </div>
+
+    <!-- ===== Right ===== -->
+    <div class="flex items-center gap-3">
+      <!-- Chat / Message Dropdown -->
+      <button
+        data-dropdown-toggle="dropdownMessage"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        type="button"
+        aria-label="Messages"
+      >
+        <iconify-icon icon="ph:chat-circle-dots" class="text-xl"></iconify-icon>
+      </button>
+      <div
+        id="dropdownMessage"
+        class="z-10 hidden w-full max-w-[394px] overflow-hidden rounded-2xl bg-white shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="m-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+            Message
+          </h2>
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-white font-bold text-primary-600 dark:bg-neutral-600 dark:text-primary-500"
+            >05</span
+          >
+        </div>
+        <div class="scroll-sm !border-t-0">
+          <div class="max-h-[400px] overflow-y-auto">
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-3.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Robiul Hasan</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-4.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Kathryn Murphy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-5.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Kathryn Murphy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+          </div>
+          <div class="px-4 py-3 text-center">
+            <a
+              href="javascript:void(0)"
+              class="text-center font-semibold text-primary-600 hover:underline dark:text-primary-500"
+              >See All Message
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Theme Toggle -->
+      <button
+        type="button"
+        id="theme-toggle"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        aria-label="Toggle theme"
+      >
+        <span id="theme-toggle-dark-icon" class="hidden">
+          <i class="ri-moon-line text-xl"></i>
+        </span>
+        <span id="theme-toggle-light-icon" class="hidden">
+          <i class="ri-sun-line text-xl"></i>
+        </span>
+      </button>
+
+      <!-- Notification Dropdown -->
+      <div class="relative">
+        <button
+          data-dropdown-toggle="dropdownNotification"
+          class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+          type="button"
+          aria-label="Notifications"
+        >
+          <iconify-icon icon="iconoir:bell" class="text-xl"></iconify-icon>
+        </button>
+        <span
+          class="pointer-events-none absolute -end-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-white bg-danger-600 text-[10px] font-bold text-white dark:border-dark-2"
+          >2</span
+        >
+      </div>
+      <div
+        id="dropdownNotification"
+        class="z-10 hidden w-full max-w-[394px] overflow-hidden rounded-2xl bg-white shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="m-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+            Notification
+          </h2>
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-white font-bold text-primary-600 dark:bg-neutral-600 dark:text-primary-500"
+            >05</span
+          >
+        </div>
+        <div class="scroll-sm !border-t-0">
+          <div class="max-h-[400px] overflow-y-auto">
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-success-200 text-success-600 dark:bg-success-600/25 dark:text-success-500"
+                >
+                  <iconify-icon icon="bitcoin-icons:verify-outline" class="text-2xl"></iconify-icon>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Congratulations</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    Your profile has been Verified. Your profile has been Verified
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-4.png"
+                    alt="Joseph image">
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Ronald Richards</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    You can stitch between artboards
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-600 dark:bg-primary-600/25 dark:text-primary-500"
+                >
+                  AM
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Arlene McCoy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    Invite you to prototyping
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+          </div>
+          <div class="px-4 py-3 text-center">
+            <a
+              href="javascript:void(0)"
+              class="text-center font-semibold text-primary-600 hover:underline dark:text-primary-500"
+              >See All Notification
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <a
+        href="company.html"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        aria-label="Settings"
+      >
+        <iconify-icon icon="solar:settings-linear" class="text-xl"></iconify-icon>
+      </a>
+
+      <!-- Profile Dropdown -->
+      <button
+        data-dropdown-toggle="dropdownProfile"
+        class="flex items-center gap-2.5"
+        type="button"
+      >
+        <img
+          src="assets/images/user.png"
+          alt="image"
+          class="h-11 w-11 rounded-full object-cover">
+        <span class="hidden text-start leading-tight md:block">
+          <span class="block text-sm font-semibold text-neutral-900 dark:text-white">Robert Fox</span>
+          <span class="block text-xs text-neutral-500 dark:text-neutral-400">Admin</span>
+        </span>
+        <iconify-icon
+          icon="lucide:chevron-down"
+          class="hidden text-lg text-neutral-500 dark:text-neutral-400 md:inline-block"
+        ></iconify-icon>
+      </button>
+      <div
+        id="dropdownProfile"
+        class="dropdown-menu-sm z-10 hidden rounded-lg bg-white p-3 shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="mb-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <div>
+            <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+              Robert Fox
+            </h2>
+            <span class="text-neutral-500 dark:text-neutral-400">Admin</span>
+          </div>
+          <button type="button" class="hover:text-danger-600 dark:text-white">
+            <iconify-icon icon="radix-icons:cross-1" class="icon text-xl"></iconify-icon>
+          </button>
+        </div>
+
+        <div class="scroll-sm max-h-[400px] overflow-y-auto pe-2">
+          <ul class="flex flex-col">
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="view-profile.html"
+              >
+                <iconify-icon icon="solar:user-linear" class="icon text-xl"></iconify-icon>
+                My Profile</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="email.html"
+              >
+                <iconify-icon icon="tabler:message-check" class="icon text-xl"></iconify-icon>
+                Inbox</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="company.html"
+              >
+                <iconify-icon icon="icon-park-outline:setting-two" class="icon text-xl"></iconify-icon>
+                Setting</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-danger-600 dark:text-white"
+                href="javascript:void(0)"
+              >
+                <iconify-icon icon="lucide:power" class="icon text-xl"></iconify-icon>
+                Log Out</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div class="dashboard-main-body">
+
+    <div class="grid grid-cols-12 gap-5">
+
+      <!-- ==================== Stat Cards (2x2) ==================== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+          <!-- Total Revenue -->
+          <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600">
+              <span class="text-neutral-700 dark:text-neutral-300 font-medium">Total Revenue</span>
+              <button type="button" data-dropdown-toggle="ddRevenue" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+                <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+              </button>
+              <div id="ddRevenue" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-2xl mb-0 text-neutral-900 dark:text-white">$124,563</h2>
+                <div class="mt-4 flex items-center gap-1">
+                  <span class="text-primary-600 text-lg leading-none dark:text-primary-500"><i class="ph ph-arrow-up"></i></span>
+                  <span class="text-primary-600 font-medium dark:text-primary-500">92.4% Avg</span>
+                </div>
+              </div>
+              <div><div id="barChart"></div></div>
+            </div>
+          </div>
+
+          <!-- Total Orders -->
+          <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600">
+              <span class="text-neutral-700 dark:text-neutral-300 font-medium">Total Orders</span>
+              <button type="button" data-dropdown-toggle="ddOrders" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+                <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+              </button>
+              <div id="ddOrders" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-2xl mb-0 text-neutral-900 dark:text-white">18,425</h2>
+                <div class="mt-4 flex items-center gap-1">
+                  <span class="text-warning-600 text-lg leading-none dark:text-warning-500"><i class="ph ph-arrows-down-up"></i></span>
+                  <span class="text-warning-600 font-medium dark:text-warning-500">60.2% Avg</span>
+                </div>
+              </div>
+              <div class="w-[140px]"><div id="lineChart"></div></div>
+            </div>
+          </div>
+
+          <!-- Conversion Rate -->
+          <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600">
+              <span class="text-neutral-700 dark:text-neutral-300 font-medium">Conversion Rate</span>
+              <button type="button" data-dropdown-toggle="ddConversion" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+                <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+              </button>
+              <div id="ddConversion" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-2xl mb-0 text-neutral-900 dark:text-white">35.5%</h2>
+                <div class="mt-4 flex items-center gap-1">
+                  <span class="text-danger-600 text-lg leading-none dark:text-danger-500"><i class="ph ph-arrow-down"></i></span>
+                  <span class="text-danger-600 font-medium dark:text-danger-500">09.4% Avg</span>
+                </div>
+              </div>
+              <div><div id="radialChart" class="-m-2" style="min-width:90px; min-height:90px;"></div></div>
+            </div>
+          </div>
+
+          <!-- Total Customers -->
+          <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600">
+              <span class="text-neutral-700 dark:text-neutral-300 font-medium">Total Customers</span>
+              <button type="button" data-dropdown-toggle="ddCustomers" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+                <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+              </button>
+              <div id="ddCustomers" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-2xl mb-0 text-neutral-900 dark:text-white">58,426</h2>
+                <div class="mt-4 flex items-center gap-1">
+                  <span class="text-success-600 text-lg leading-none dark:text-success-500"><i class="ph ph-arrow-down-right"></i></span>
+                  <span class="text-success-600 font-medium dark:text-success-500">44.7% Avg</span>
+                </div>
+              </div>
+              <div class="w-[140px]"><div id="columnChart"></div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ==================== Delivery Status ==================== -->
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-6 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-primary-50 dark:bg-primary-600/10 border border-primary-200 dark:border-primary-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-cube text-primary-600 text-2xl dark:text-primary-500"></i>
+              </div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Delivery Status</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Delivery performance</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Weekly</option><option>Monthly</option><option>Yearly</option>
+            </select>
+          </div>
+
+          <!-- Segmented bar -->
+          <div class="flex mb-2">
+            <span class="text-sm font-semibold text-neutral-600 dark:text-neutral-300" style="width:25%;">25%</span>
+            <span class="text-sm font-semibold text-neutral-600 dark:text-neutral-300" style="width:45%;">45%</span>
+            <span class="text-sm font-semibold text-neutral-600 dark:text-neutral-300" style="width:15%;">15%</span>
+            <span class="text-sm font-semibold text-neutral-600 dark:text-neutral-300" style="width:15%;">15%</span>
+          </div>
+          <div class="flex h-2 rounded-full overflow-hidden">
+            <span style="width:25%; background:#06b6d4;"></span>
+            <span style="width:45%; background:#22c55e;"></span>
+            <span style="width:15%; background:#facc15;"></span>
+            <span style="width:15%; background:#f87171;"></span>
+          </div>
+
+          <!-- Legend -->
+          <div class="mt-5">
+            <div class="flex items-center justify-between py-4 border-b border-neutral-200 dark:border-neutral-600">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#06b6d4;"></span>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">On-Time Delivery</span>
+              </div>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold">1253</span>
+            </div>
+            <div class="flex items-center justify-between py-4 border-b border-neutral-200 dark:border-neutral-600">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#22c55e;"></span>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Delivered</span>
+              </div>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold">859</span>
+            </div>
+            <div class="flex items-center justify-between py-4 border-b border-neutral-200 dark:border-neutral-600">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#facc15;"></span>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">In Transit</span>
+              </div>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold">320</span>
+            </div>
+            <div class="flex items-center justify-between py-4">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#f87171;"></span>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Delayed</span>
+              </div>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold">320</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Returning Clients ==================== -->
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-center justify-between gap-2 pb-5 mb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 border border-danger-100 dark:border-danger-600/20 rounded-full flex items-center justify-center">
+                <iconify-icon icon="solar:users-group-rounded-outline" class="text-danger-600 text-2xl leading-none flex dark:text-danger-500"></iconify-icon>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Returning Clients</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Customer retention rate</span>
+              </div>
+            </div>
+            <button type="button" data-dropdown-toggle="ddReturning" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+              <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+            </button>
+            <div id="ddReturning" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+            </div>
+          </div>
+
+          <div class="mb-5 text-center">
+            <h2 class="text-[40px] font-semibold mb-2 text-neutral-900 dark:text-white">85%</h2>
+            <div class="inline-flex items-center gap-2">
+              <span class="text-primary-600 text-lg leading-none dark:text-primary-500"><i class="ph ph-arrow-up"></i></span>
+              <span class="text-primary-600 font-medium dark:text-primary-500">+5.2% from last month</span>
+            </div>
+          </div>
+
+          <div class="border-t border-neutral-200 dark:border-neutral-600">
+            <div id="returningClientsChart" class="-mt-4"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Sales Overview ==================== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-success-50 dark:bg-success-600/10 border border-success-200 dark:border-success-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-success-600 text-2xl leading-none flex dark:text-success-500"><i class="ph ph-tag"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Sales Overview</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Easily manage customer information and order updates while keeping sales records.</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option><option>This Month</option><option>This Year</option><option>Today</option>
+            </select>
+          </div>
+          <div class="flex gap-4 md:flex-nowrap flex-wrap">
+            <div class="flex flex-col gap-3 shrink-0">
+              <div class="border border-primary-100 dark:border-primary-600/20 bg-primary-50 dark:bg-primary-600/10 rounded-xl p-4 min-w-[140px]">
+                <div class="border-l-2 border-primary-600 ps-4">
+                  <h2 class="text-xl font-bold text-neutral-900 dark:text-white mb-0">5,458</h2>
+                  <span class="text-neutral-500 dark:text-neutral-400 text-sm">Sales Amount</span>
+                </div>
+              </div>
+              <div class="border border-warning-200 dark:border-warning-600/20 bg-warning-100 dark:bg-warning-600/10 rounded-xl p-4 min-w-[140px]">
+                <div class="border-l-2 border-warning-600 ps-4">
+                  <h2 class="text-xl font-bold text-neutral-900 dark:text-white mb-0">1,254</h2>
+                  <span class="text-neutral-500 dark:text-neutral-400 text-sm">Active Orders</span>
+                </div>
+              </div>
+            </div>
+            <div class="grow">
+              <div id="salesOverviewChart" class="-my-4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Order Summary ==================== -->
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-center justify-between gap-2 pb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-cyan-50 dark:bg-cyan-600/10 border border-cyan-100 dark:border-cyan-600/20 rounded-full flex items-center justify-center">
+                <iconify-icon icon="solar:bag-outline" class="text-cyan-600 text-2xl leading-none flex dark:text-cyan-500"></iconify-icon>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Order Summary</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Orders overview snapshot</span>
+              </div>
+            </div>
+            <button type="button" data-dropdown-toggle="ddOrderSummary" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+              <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+            </button>
+            <div id="ddOrderSummary" class="hidden z-20 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+              <button type="button" class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button>
+            </div>
+          </div>
+          <div id="orderSummaryChart"></div>
+          <ul class="flex items-center justify-center gap-4 mt-3 flex-wrap">
+            <li class="flex items-center gap-2">
+              <span class="shrink-0 w-1.5 h-1.5 bg-primary-600 rounded-full"></span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Completed</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="shrink-0 w-1.5 h-1.5 bg-cyan-600 rounded-full"></span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">New Order</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="shrink-0 w-1.5 h-1.5 bg-danger-400 rounded-full"></span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Pending</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ==================== Revenue by Category ==================== -->
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-center justify-between gap-2 pb-5 mb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-warning-50 dark:bg-warning-600/10 border border-warning-100 dark:border-warning-600/20 rounded-full flex items-center justify-center">
+                <iconify-icon icon="solar:bag-2-outline" class="text-warning-600 text-2xl leading-none flex dark:text-warning-500"></iconify-icon>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Revenue by Category</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Revenue breakdown</span>
+              </div>
+            </div>
+            <button type="button" data-dropdown-toggle="ddRevenueCat" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+              <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+            </button>
+            <div id="ddRevenueCat" class="hidden z-20 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+              <button type="button" class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button>
+            </div>
+          </div>
+          <div class="relative">
+            <div id="revenueByCategoryChart"></div>
+            <div class="absolute bottom-6 left-1/2 -translate-x-1/2 text-center">
+              <span class="text-neutral-400 text-sm block">Total Products</span>
+              <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">25.59K</h2>
+            </div>
+          </div>
+          <ul class="flex flex-wrap gap-x-4 gap-y-2 mt-3">
+            <li class="flex items-center gap-2"><span class="shrink-0 w-1.5 h-1.5 bg-primary-600 rounded-full"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm">Fashion</span></li>
+            <li class="flex items-center gap-2"><span class="shrink-0 w-1.5 h-1.5 bg-danger-400 rounded-full"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm">Beauty</span></li>
+            <li class="flex items-center gap-2"><span class="shrink-0 w-1.5 h-1.5 bg-cyan-600 rounded-full"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm">Medical</span></li>
+            <li class="flex items-center gap-2"><span class="shrink-0 w-1.5 h-1.5 bg-purple rounded-full"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm">Sports</span></li>
+            <li class="flex items-center gap-2"><span class="shrink-0 w-1.5 h-1.5 bg-success-600 rounded-full"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm">Electronics</span></li>
+            <li class="flex items-center gap-2"><span class="shrink-0 w-1.5 h-1.5 bg-warning-400 rounded-full"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm">Furniture</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ==================== Top Customers ==================== -->
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-success-50 dark:bg-success-600/10 border border-success-200 dark:border-success-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-success-600 text-xl dark:text-success-500"><i class="ph ph-users-three"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Top Customers</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Best customer growth</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Yearly</option><option>Monthly</option><option>Weekly</option><option>Today</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg shrink-0 bg-info-50 dark:bg-info-600/10 flex justify-center items-center overflow-hidden"><img src="assets/images/homes/dashboard-img1.png" alt="Guy Hawkins"></div>
+                <div class="grow"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Guy Hawkins</h2><span class="text-sm text-neutral-500 dark:text-neutral-400 font-normal">15 Purchases</span></div>
+              </div>
+              <span class="text-neutral-900 dark:text-white font-medium text-lg">$7,750</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg shrink-0 bg-info-50 dark:bg-info-600/10 flex justify-center items-center overflow-hidden"><img src="assets/images/homes/dashboard-img2.png" alt="Cody Fisher"></div>
+                <div class="grow"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Cody Fisher</h2><span class="text-sm text-neutral-500 dark:text-neutral-400 font-normal">18 Purchases</span></div>
+              </div>
+              <span class="text-neutral-900 dark:text-white font-medium text-lg">$2,100</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg shrink-0 bg-info-50 dark:bg-info-600/10 flex justify-center items-center overflow-hidden"><img src="assets/images/homes/dashboard-img3.png" alt="Theresa Webb"></div>
+                <div class="grow"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Theresa Webb</h2><span class="text-sm text-neutral-500 dark:text-neutral-400 font-normal">24 Purchases</span></div>
+              </div>
+              <span class="text-neutral-900 dark:text-white font-medium text-lg">$9,450</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg shrink-0 bg-info-50 dark:bg-info-600/10 flex justify-center items-center overflow-hidden"><img src="assets/images/homes/dashboard-img4.png" alt="Ronald Richards"></div>
+                <div class="grow"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Ronald Richards</h2><span class="text-sm text-neutral-500 dark:text-neutral-400 font-normal">27 Purchases</span></div>
+              </div>
+              <span class="text-neutral-900 dark:text-white font-medium text-lg">$1,000</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg shrink-0 bg-info-50 dark:bg-info-600/10 flex justify-center items-center overflow-hidden"><img src="assets/images/homes/dashboard-img5.png" alt="Arlene McCoy"></div>
+                <div class="grow"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Arlene McCoy</h2><span class="text-sm text-neutral-500 dark:text-neutral-400 font-normal">21 Purchases</span></div>
+              </div>
+              <span class="text-neutral-900 dark:text-white font-medium text-lg">$2,700</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg shrink-0 bg-info-50 dark:bg-info-600/10 flex justify-center items-center overflow-hidden"><img src="assets/images/homes/dashboard-img6.png" alt="Kristin Watson"></div>
+                <div class="grow"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Kristin Watson</h2><span class="text-sm text-neutral-500 dark:text-neutral-400 font-normal">37 Purchases</span></div>
+              </div>
+              <span class="text-neutral-900 dark:text-white font-medium text-lg">$7,000</span>
+            </div>
+
+            <a href="javascript:void(0)" class="flex items-center gap-2 text-primary-600 hover:text-primary-800 text-base mt-3 dark:text-primary-500">See All Customers <span><i class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Top Sellers ==================== -->
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 border border-danger-200 dark:border-danger-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-danger-600 text-xl dark:text-danger-500"><i class="ph-bold ph-users"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Top Sellers</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Track best-selling items</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Yearly</option><option>Monthly</option><option>Weekly</option><option>Today</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center">
+                <img src="assets/images/homes/dashboard-img12.png" alt="Robert Fox" class="w-10 h-10 rounded-full shrink-0 me-3 overflow-hidden">
+                <div class="grow">
+                  <div class="flex items-center gap-1 text-base"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Robert Fox</h2><span class="text-success-500"><i class="ph-fill ph-seal-check"></i></span></div>
+                  <span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">Customer ID #76431</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1 mb-1">
+                  <span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ph-fill ph-star-half"></i></span>
+                </div>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm block text-right">Out of 5.00</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center">
+                <img src="assets/images/homes/dashboard-img11.png" alt="Kristin Watson" class="w-10 h-10 rounded-full shrink-0 me-3 overflow-hidden">
+                <div class="grow">
+                  <div class="flex items-center gap-1 text-base"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Kristin Watson</h2><span class="text-success-500"><i class="ph-fill ph-seal-check"></i></span></div>
+                  <span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">Customer ID #76431</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1 mb-1">
+                  <span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ph-fill ph-star-half"></i></span>
+                </div>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm block text-right">Out of 5.00</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center">
+                <img src="assets/images/homes/dashboard-img10.png" alt="Jacob Jones" class="w-10 h-10 rounded-full shrink-0 me-3 overflow-hidden">
+                <div class="grow">
+                  <div class="flex items-center gap-1 text-base"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Jacob Jones</h2><span class="text-success-500"><i class="ph-fill ph-seal-check"></i></span></div>
+                  <span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">Customer ID #76431</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1 mb-1">
+                  <span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ph-fill ph-star-half"></i></span>
+                </div>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm block text-right">Out of 5.00</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center">
+                <img src="assets/images/homes/dashboard-img9.png" alt="Arlene McCoy" class="w-10 h-10 rounded-full shrink-0 me-3 overflow-hidden">
+                <div class="grow">
+                  <div class="flex items-center gap-1 text-base"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Arlene McCoy</h2><span class="text-success-500"><i class="ph-fill ph-seal-check"></i></span></div>
+                  <span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">Customer ID #76431</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1 mb-1">
+                  <span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ph-fill ph-star-half"></i></span>
+                </div>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm block text-right">Out of 5.00</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center">
+                <img src="assets/images/homes/dashboard-img8.png" alt="Darrell Steward" class="w-10 h-10 rounded-full shrink-0 me-3 overflow-hidden">
+                <div class="grow">
+                  <div class="flex items-center gap-1 text-base"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Darrell Steward</h2><span class="text-success-500"><i class="ph-fill ph-seal-check"></i></span></div>
+                  <span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">Customer ID #76431</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1 mb-1">
+                  <span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ph-fill ph-star-half"></i></span>
+                </div>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm block text-right">Out of 5.00</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-transparent hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:border-neutral-200 dark:hover:border-neutral-600 transition">
+              <div class="flex items-center">
+                <img src="assets/images/homes/dashboard-img7.png" alt="Courtney Henry" class="w-10 h-10 rounded-full shrink-0 me-3 overflow-hidden">
+                <div class="grow">
+                  <div class="flex items-center gap-1 text-base"><h2 class="text-base mb-0 font-semibold text-neutral-900 dark:text-white">Courtney Henry</h2><span class="text-success-500"><i class="ph-fill ph-seal-check"></i></span></div>
+                  <span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">Customer ID #76431</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-1 mb-1">
+                  <span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ri-star-fill"></i></span><span class="text-lg text-warning-600 flex leading-none dark:text-warning-500"><i class="ph-fill ph-star-half"></i></span>
+                </div>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm block text-right">Out of 5.00</span>
+              </div>
+            </div>
+
+            <a href="javascript:void(0)" class="flex items-center gap-2 text-primary-600 hover:text-primary-800 text-base mt-3 dark:text-primary-500">See All Sellers <span><i class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Revenue By Locations ==================== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full flex flex-col">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-success-50 dark:bg-success-600/10 border border-success-200 dark:border-success-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-success-600 text-xl dark:text-success-500"><i class="ph-bold ph-users"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Revenue By Locations</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Analyze revenue distribution across global locations</span>
+              </div>
+            </div>
+            <span class="text-2xl text-neutral-400"><i class="ph-bold ph-dots-three-vertical"></i></span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 grow">
+            <div class="flex min-h-[280px]"><div id="world-map" class="bg-transparent w-full h-full"></div></div>
+            <div class="md:border-l md:border-neutral-200 dark:md:border-neutral-600 flex flex-col justify-between">
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-3 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img13.png" alt="United States" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">United States</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">85%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-3 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img14.png" alt="China" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">China</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">67%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-3 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img15.png" alt="Australia" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">Australia</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">74%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-3 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img16.png" alt="Germany" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">Germany</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">63%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-3 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img17.png" alt="Canada" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">Canada</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">81%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-3 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img18.png" alt="France" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">France</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">75%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+              <div class="flex items-center gap-2 justify-between flex-wrap py-2 px-4">
+                <div class="flex items-center gap-3"><span class="flex items-center justify-center"><img src="assets/images/homes/dashboard-img19.png" alt="Turkey" class="w-full h-full"></span><span class="font-normal text-base text-neutral-700 dark:text-neutral-300">Turkey</span></div>
+                <span class="font-semibold text-base text-neutral-700 dark:text-neutral-200">55%</span>
+              </div>
+              <span class="block w-full border-t border-neutral-200 dark:border-neutral-600"></span>
+            </div>
+          </div>
+
+          <div class="mt-6 flex items-center gap-4 justify-between flex-wrap">
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Yearly</option><option>Monthly</option><option>Weekly</option><option>Today</option>
+            </select>
+            <a href="javascript:void(0)" class="flex items-center gap-2 text-primary-600 hover:text-primary-800 text-base dark:text-primary-500">View All Locations <span><i class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Recent Orders ==================== -->
+      <div class="col-span-12 2xl:col-span-8">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-primary-50 dark:bg-primary-600/10 border border-primary-200 dark:border-primary-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-primary-600 text-2xl leading-none flex dark:text-primary-500"><i class="ph ph-shopping-cart"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Recent Orders</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Latest customer orders with status, payment, and totals</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option><option>This Month</option><option>This Year</option><option>Today</option>
+            </select>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-max" id="recentOrdersTable">
+              <thead>
+                <tr>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Order ID <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Customer <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Create <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Total <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Profit <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Status <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Action <i class="ph ph-arrows-down-up ms-1"></i></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1005</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img1.png" alt="Guy Hawkins" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Guy Hawkins</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">22 Apr, 25<br>06:42 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 4500</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 839</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-danger-600 border border-danger-200 dark:border-danger-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-danger-500">Rejected</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow1" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow1" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1009</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img2.png" alt="Jane Cooper" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Jane Cooper</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">12 Feb, 25<br>07:38 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 783.83</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 4500</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-primary-600 border border-primary-200 dark:border-primary-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-primary-500">Confirmed</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow2" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow2" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1010</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img3.png" alt="Bessie Cooper" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Bessie Cooper</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">07 Dec, 24<br>01:34 pm</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 837.92</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 837.92</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-danger-600 border border-danger-200 dark:border-danger-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-danger-500">Rejected</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow3" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow3" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1004</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img4.png" alt="Jerome Bell" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Jerome Bell</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">22 Nov, 24<br>01:55 pm</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 74.03</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 783.83</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-warning-600 border border-warning-200 dark:border-warning-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-warning-500">Pending</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow4" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow4" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1007</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img5.png" alt="Savannah Nguyen" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Savannah Nguyen</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">17 Sep, 24<br>05:36 pm</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 91.83</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 92.93</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-primary-600 border border-primary-200 dark:border-primary-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-primary-500">Confirmed</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow5" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow5" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1002</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img6.png" alt="Theresa Webb" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Theresa Webb</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">13 Aug, 24<br>04:02 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 839</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 830.92</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-cyan-600 border border-cyan-200 dark:border-cyan-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-cyan-500">Shipped</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow6" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow6" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1006</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img7.png" alt="Wade Warren" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Wade Warren</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">13 Aug, 24<br>04:02 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 73.02</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 74.03</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-danger-600 border border-danger-200 dark:border-danger-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-danger-500">Rejected</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow7" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow7" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1006</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img8.png" alt="Jacob Jones" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Jacob Jones</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">13 Aug, 24<br>04:02 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 73.02</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 74.03</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-primary-600 border border-primary-200 dark:border-primary-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-primary-500">Confirmed</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow8" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow8" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1006</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img9.png" alt="Dianne Russell" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Dianne Russell</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">13 Aug, 24<br>04:02 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 73.02</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 74.03</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-warning-600 border border-warning-200 dark:border-warning-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-warning-500">Pending</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow9" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow9" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1006</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img10.png" alt="Devon Lane" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Devon Lane</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">13 Aug, 24<br>04:02 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 73.02</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 74.03</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-primary-600 border border-primary-200 dark:border-primary-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-primary-500">Confirmed</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow10" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow10" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-semibold text-neutral-900 dark:text-white">INV-1008</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2"><img src="assets/images/homes/recent-order-img11.png" alt="Annette Black" class="w-8 h-8 rounded-full shrink-0"><span class="text-sm font-medium text-neutral-900 dark:text-white">Annette Black</span></div></td>
+                  <td class="py-3 px-5"><span class="text-sm text-neutral-500 dark:text-neutral-400 font-medium">01 Jun, 24<br>02:02 am</span></td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 802</td>
+                  <td class="py-3 px-5 text-sm text-neutral-900 dark:text-white font-medium">$ 91.83</td>
+                  <td class="py-3 px-5"><span class="inline-flex text-cyan-600 border border-cyan-200 dark:border-cyan-600/20 px-5 py-1.5 font-medium text-sm rounded-full dark:text-cyan-500">Shipped</span></td>
+                  <td class="py-3 px-5">
+                    <button type="button" data-dropdown-toggle="ddRow11" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddRow11" class="hidden z-30 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+                      <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pagination -->
+          <div class="flex items-center justify-between gap-2 mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <label class="inline-flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" id="switchCheckDefault" class="sr-only peer">
+              <span class="block relative w-11 h-6 bg-neutral-200 dark:bg-neutral-600 rounded-full peer-checked:bg-primary-600 after:content-[''] after:absolute after:top-0.5 after:start-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full"></span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Dense</span>
+            </label>
+            <div class="flex items-center gap-4 flex-wrap">
+              <div class="flex items-center gap-2">
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm">Rows per page:</span>
+                <select class="w-auto border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 rounded bg-white dark:bg-dark-2 text-sm py-1 px-2">
+                  <option>11</option><option>25</option><option>50</option>
+                </select>
+              </div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">1–11 of 1000</span>
+              <div class="flex items-center gap-1">
+                <button class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i class="ph ph-caret-left text-lg"></i></button>
+                <button class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i class="ph ph-caret-right text-lg"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Payment Methods + Customer Satisfaction ==================== -->
+      <div class="col-span-12 2xl:col-span-4">
+
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] mb-6">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-warning-50 dark:bg-warning-600/10 border border-warning-200 dark:border-warning-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-warning-600 text-2xl leading-none flex dark:text-warning-500"><i class="ph ph-credit-card"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Payment Methods</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Customer most used payment options</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Weekly</option><option>Monthly</option><option>Yearly</option>
+            </select>
+          </div>
+          <div id="paymentMethodsChart"></div>
+        </div>
+
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px]">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-primary-50 dark:bg-primary-600/10 border border-primary-200 dark:border-primary-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-primary-600 text-2xl leading-none flex dark:text-primary-500"><i class="ph ph-smiley"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Customer Satisfaction</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Track ratings and feedback trends.</span>
+              </div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Weekly</option><option>Monthly</option><option>Yearly</option>
+            </select>
+          </div>
+
+          <div class="mb-8">
+            <h2 class="text-4xl font-semibold mb-1 text-neutral-900 dark:text-white">4.9<span class="text-neutral-500 dark:text-neutral-400 text-xl font-normal">/5</span></h2>
+            <div class="flex items-center gap-3 flex-wrap">
+              <div class="flex items-center gap-1.5 mb-1">
+                <i class="ph-fill ph-star text-warning-600 text-lg leading-none dark:text-warning-500"></i>
+                <i class="ph-fill ph-star text-warning-600 text-lg leading-none dark:text-warning-500"></i>
+                <i class="ph-fill ph-star text-warning-600 text-lg leading-none dark:text-warning-500"></i>
+                <i class="ph-fill ph-star text-warning-600 text-lg leading-none dark:text-warning-500"></i>
+                <i class="ph-fill ph-star-half text-warning-600 text-lg leading-none dark:text-warning-500"></i>
+              </div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Based on 25,847 reviews</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-2">
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm font-bold flex items-center gap-1"><i class="ph-fill ph-star text-neutral-500 text-base"></i>5</span>
+              <div class="grow h-2 bg-neutral-200 dark:bg-neutral-700 rounded overflow-hidden"><div class="h-full bg-warning-600 rounded" style="width:90%"></div></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm min-w-[32px]">90%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm font-bold flex items-center gap-1"><i class="ph-fill ph-star text-neutral-500 text-base"></i>4</span>
+              <div class="grow h-2 bg-neutral-200 dark:bg-neutral-700 rounded overflow-hidden"><div class="h-full bg-warning-600 rounded" style="width:75%"></div></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm min-w-[32px]">75%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm font-bold flex items-center gap-1"><i class="ph-fill ph-star text-neutral-500 text-base"></i>3</span>
+              <div class="grow h-2 bg-neutral-200 dark:bg-neutral-700 rounded overflow-hidden"><div class="h-full bg-warning-600 rounded" style="width:67%"></div></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm min-w-[32px]">67%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm font-bold flex items-center gap-1"><i class="ph-fill ph-star text-neutral-500 text-base"></i>2</span>
+              <div class="grow h-2 bg-neutral-200 dark:bg-neutral-700 rounded overflow-hidden"><div class="h-full bg-warning-600 rounded" style="width:44%"></div></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm min-w-[32px]">44%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm font-bold flex items-center gap-1"><i class="ph-fill ph-star text-neutral-500 text-base"></i>1</span>
+              <div class="grow h-2 bg-neutral-200 dark:bg-neutral-700 rounded overflow-hidden"><div class="h-full bg-warning-600 rounded" style="width:21%"></div></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm min-w-[32px]">21%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Stock Alerts ==================== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] mb-6">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 border border-danger-200 dark:border-danger-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-danger-600 text-2xl leading-none flex dark:text-danger-500"><i class="ph ph-warning"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Stock Alerts</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Monitor inventory shortages before products go out.</span>
+              </div>
+            </div>
+            <button type="button" data-dropdown-toggle="ddStock" class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white">
+              <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+            </button>
+            <div id="ddStock" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3.5">
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-info-50 dark:bg-info-600/10 border border-info-100 dark:border-info-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">Tempered Glass Screen Protector</p><span class="text-info-600 text-sm font-medium dark:text-info-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-info-600 font-semibold text-base dark:text-info-500">Restock</a></div>
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-danger-50 dark:bg-danger-600/10 border border-danger-100 dark:border-danger-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">Wireless Charging Pad</p><span class="text-danger-600 text-sm font-medium dark:text-danger-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-danger-600 font-semibold text-base dark:text-danger-500">Restock</a></div>
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-primary-50 dark:bg-primary-600/10 border border-primary-100 dark:border-primary-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">Noise Cancelling Earbuds</p><span class="text-primary-600 text-sm font-medium dark:text-primary-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-primary-600 font-semibold text-base dark:text-primary-500">Restock</a></div>
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-success-50 dark:bg-success-600/10 border border-success-200 dark:border-success-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">Wireless Mouse</p><span class="text-success-600 text-sm font-medium dark:text-success-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-success-600 font-semibold text-base dark:text-success-500">Restock</a></div>
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-warning-50 dark:bg-warning-600/10 border border-warning-200 dark:border-warning-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">Fitness Tracker Band</p><span class="text-warning-600 text-sm font-medium dark:text-warning-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-warning-600 font-semibold text-base dark:text-warning-500">Restock</a></div>
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-cyan-50 dark:bg-cyan-600/10 border border-cyan-100 dark:border-cyan-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">LED Desk Lamp</p><span class="text-cyan-600 text-sm font-medium dark:text-cyan-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-cyan-600 font-semibold text-base dark:text-cyan-500">Restock</a></div>
+            <div class="flex items-center justify-between py-2.5 px-4 rounded-xl bg-danger-50 dark:bg-danger-600/10 border border-danger-100 dark:border-danger-600/20"><div class="flex flex-col"><p class="font-medium text-neutral-900 dark:text-white mb-0 text-lg mb-2">Bluetooth Speaker Mini</p><span class="text-danger-600 text-sm font-medium dark:text-danger-500">Only 5 left</span></div><a href="javascript:void(0)" class="text-danger-600 font-semibold text-base dark:text-danger-500">Restock</a></div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-600">
+            <a href="javascript:void(0)" class="flex items-center gap-1 text-primary-600 hover:text-primary-800 text-base font-medium dark:text-primary-500">View All Stock <span><i class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Store Activity Timeline ==================== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] mb-6">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-5 border-b border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-info-50 dark:bg-info-600/10 border border-info-200 dark:border-info-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-info-600 text-2xl leading-none flex dark:text-info-500"><i class="ph ph-storefront"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Store Activity Timeline</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Monitor recent activity across your e-commerce store</span>
+              </div>
+            </div>
+            <a href="javascript:void(0)" class="shrink-0 flex items-center gap-1 text-primary-600 hover:text-primary-800 text-sm font-semibold dark:text-primary-500">View All Activity <i class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a>
+          </div>
+
+          <div>
+            <div class="flex gap-4">
+              <div class="flex flex-col items-center shrink-0">
+                <div class="w-10 h-10 rounded-full border border-success-200 dark:border-success-600/20 bg-success-50 dark:bg-success-600/10 flex items-center justify-center shrink-0"><i class="ph ph-shopping-bag text-success-600 text-lg dark:text-success-500"></i></div>
+                <div class="w-px grow bg-neutral-200 dark:bg-neutral-600 my-1"></div>
+              </div>
+              <div class="grow pb-10">
+                <div class="flex items-start justify-between gap-2 mb-1"><h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">New order placed</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal shrink-0">2 minutes ago</span></div>
+                <p class="text-neutral-500 dark:text-neutral-400 text-sm mb-5">Order #ORD-2847 from Emma Wilson for $249.00</p>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="inline-flex rounded-full border border-primary-200 dark:border-primary-600/20 text-primary-600 px-3 py-1 font-medium text-xs dark:text-primary-500">Wireless Headphones</span>
+                  <span class="inline-flex rounded-full border border-success-200 dark:border-success-600/20 text-success-600 px-3 py-1 font-medium text-xs dark:text-success-500">Payment Received</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="flex flex-col items-center shrink-0">
+                <div class="w-10 h-10 rounded-full border border-danger-200 dark:border-danger-600/20 bg-danger-50 dark:bg-danger-600/10 flex items-center justify-center shrink-0"><i class="ph ph-arrow-counter-clockwise text-danger-600 text-lg dark:text-danger-500"></i></div>
+                <div class="w-px grow bg-neutral-200 dark:bg-neutral-600 my-1"></div>
+              </div>
+              <div class="grow pb-10">
+                <div class="flex items-start justify-between gap-2 mb-1"><h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Refund requested</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal shrink-0">1 hour ago</span></div>
+                <p class="text-neutral-500 dark:text-neutral-400 text-sm mb-5">Lisa Anderson requested refund for Order #ORD-2843</p>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <button type="button" class="rounded-full bg-primary-600 hover:bg-primary-700 text-white px-5 py-1 font-semibold text-sm">Approve</button>
+                  <button type="button" class="rounded-full border border-primary-600 text-primary-600 hover:bg-primary-100 px-5 py-1 font-semibold text-sm dark:text-primary-500">Decline</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="flex flex-col items-center shrink-0">
+                <div class="w-10 h-10 rounded-full border border-warning-200 dark:border-warning-600/20 bg-warning-50 dark:bg-warning-600/10 flex items-center justify-center shrink-0"><i class="ph ph-star text-warning-600 text-lg dark:text-warning-500"></i></div>
+                <div class="w-px grow bg-neutral-200 dark:bg-neutral-600 my-1"></div>
+              </div>
+              <div class="grow pb-10">
+                <div class="flex items-start justify-between gap-2 mb-1"><h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">New review received</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal shrink-0">3 hours ago</span></div>
+                <p class="text-neutral-500 dark:text-neutral-400 text-sm mb-5">Michael Chen left a 5-star review for Smart Watch Pro</p>
+                <div class="bg-info-50 dark:bg-info-600/10 border border-info-100 dark:border-info-600/20 rounded-lg px-4 py-2.5"><p class="text-info-600 text-sm mb-0 italic dark:text-info-500">"Excellent product! Fast delivery and great quality. Highly recommend!"</p></div>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="flex flex-col items-center shrink-0">
+                <div class="w-10 h-10 rounded-full border border-neutral-200 dark:border-neutral-600 bg-neutral-50 dark:bg-neutral-700 flex items-center justify-center shrink-0"><i class="ph ph-user text-neutral-500 dark:text-neutral-300 text-lg"></i></div>
+                <div class="w-px grow bg-neutral-200 dark:bg-neutral-600 my-1"></div>
+              </div>
+              <div class="grow pb-10">
+                <div class="flex items-start justify-between gap-2 mb-1"><h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">New customer registered</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal shrink-0">5 hours ago</span></div>
+                <p class="text-neutral-500 dark:text-neutral-400 text-sm mb-5">Jessica Taylor created a new account and subscribed to newsletter</p>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="inline-flex rounded-full border border-success-200 dark:border-success-600/20 text-success-600 px-4 py-2 font-medium text-xs dark:text-success-500">demo@gmail.com</span>
+                  <span class="inline-flex rounded-full border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-2 font-medium text-xs dark:text-danger-500">Newsletter Subscriber</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="flex flex-col items-center shrink-0">
+                <div class="w-10 h-10 rounded-full border border-info-200 dark:border-info-600/20 bg-info-50 dark:bg-info-600/10 flex items-center justify-center shrink-0"><i class="ph ph-truck text-info-600 text-lg dark:text-info-500"></i></div>
+              </div>
+              <div class="grow">
+                <div class="flex items-start justify-between gap-2 mb-1"><h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Order shipped</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal shrink-0">8 hours ago</span></div>
+                <p class="text-neutral-500 dark:text-neutral-400 text-sm mb-5">Order #ORD-2846 has been shipped via FedEx Express</p>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="inline-flex rounded-full border border-neutral-200 dark:border-neutral-600 text-neutral-500 dark:text-neutral-400 bg-neutral-50 dark:bg-neutral-700 px-4 py-2 font-medium text-xs">Tracking: FDX-8472-9283-4721</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Customer Growth ==================== -->
+      <div class="col-span-12 2xl:col-span-8">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] mb-6">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-2">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-primary-50 dark:bg-primary-600/10 border border-primary-200 dark:border-primary-600/20 rounded-full flex items-center justify-center shrink-0">
+                <span class="text-primary-600 text-2xl leading-none flex dark:text-primary-500"><i class="ph ph-user-list"></i></span>
+              </div>
+              <div>
+                <h2 class="font-semibold mb-0 text-lg text-neutral-900 dark:text-white">Customer Growth</h2>
+                <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Measure customer growth rate and engagement from recent sales activity.</span>
+              </div>
+            </div>
+            <select class="shrink-0 w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-4 pe-8">
+              <option>This Week</option><option>This Month</option><option>This Year</option><option>Today</option>
+            </select>
+          </div>
+          <div id="customerGrowthChart"></div>
+        </div>
+      </div>
+
+      <!-- ==================== Quick Actions ==================== -->
+      <div class="col-span-12 2xl:col-span-4">
+        <div class="p-6 rounded-[20px] mb-6 bg-primary-600">
+          <div class="flex items-start justify-between gap-2 pb-5 mb-2">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full flex items-center justify-center shrink-0 bg-white/15"><i class="ph ph-lightning text-white text-2xl"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-white">Quick Actions</h2>
+                <span class="text-sm font-normal text-white/75">Create products, coupons, &amp; invoices quickly.</span>
+              </div>
+            </div>
+            <button type="button" data-dropdown-toggle="ddQuick" class="text-white/75 hover:text-white">
+              <iconify-icon icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon>
+            </button>
+            <div id="ddQuick" class="hidden z-20 w-40 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button>
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button>
+              <button type="button" class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-danger-100 dark:hover:bg-danger-500/20 hover:text-danger-600"><iconify-icon icon="fluent:delete-24-regular" class="text-lg leading-none"></iconify-icon>Delete</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <a href="javascript:void(0)" class="flex items-center justify-center gap-2.5 py-2 px-5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-base no-underline transition"><i class="ph ph-plus-circle text-xl"></i>Add Product</a>
+            <a href="javascript:void(0)" class="flex items-center justify-center gap-2.5 py-2 px-5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-base no-underline transition"><i class="ph ph-tag text-xl"></i>Create Discount</a>
+            <a href="javascript:void(0)" class="flex items-center justify-center gap-2.5 py-2 px-5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-base no-underline transition"><i class="ph ph-file-text text-xl"></i>Generate Invoice</a>
+            <a href="javascript:void(0)" class="flex items-center justify-center gap-2.5 py-2 px-5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-base no-underline transition"><i class="ph ph-envelope-simple text-xl"></i>Send Email</a>
+            <a href="javascript:void(0)" class="flex items-center justify-center gap-2.5 py-2 px-5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-base no-underline transition"><i class="ph ph-chart-bar text-xl"></i>View Reports</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="d-footer">
+  <div class="flex items-center justify-between gap-3 flex-wrap">
+    <p class="mb-0 text-neutral-600">&copy; 2026 Admina. All Rights Reserved.</p>
+    <p class="mb-0">Made by <span class="text-primary-600 dark:text-primary-600">Admina</span></p>
+  </div>
+</footer>
+</main>
+
+  <!-- jQuery library js -->
+  <script src="assets/js/lib/jquery-3.7.1.min.js"></script>
+  <!-- Apex Chart js -->
+  <script src="assets/js/lib/apexcharts.min.js"></script>
+  <!-- Data Table js -->
+  <script src="assets/js/lib/simple-datatables.min.js"></script>
+  <!-- Iconify Font js -->
+  <script src="assets/js/lib/iconify-icon.min.js"></script>
+  <!-- Iconify offline bundle (registers all used icons locally, no API/CDN) -->
+  <script src="assets/js/lib/iconify-bundle.js"></script>
+  <!-- jQuery UI js -->
+  <script src="assets/js/lib/jquery-ui.min.js"></script>
+  <!-- Vector Map js -->
+  <script src="assets/js/lib/jquery-jvectormap-2.0.5.min.js"></script>
+  <script src="assets/js/lib/jquery-jvectormap-world-mill-en.js"></script>
+  <!-- Popup js -->
+  <script src="assets/js/lib/magnifc-popup.min.js"></script>
+  <!-- Slick Slider js -->
+  <script src="assets/js/lib/slick.min.js"></script>
+  <!-- prism js -->
+  <script src="assets/js/lib/prism.js"></script>
+  <!-- file upload js -->
+  <script src="assets/js/lib/file-upload.js"></script>
+  <!-- audio player -->
+  <script src="assets/js/lib/audioplayer.js"></script>
+  
+  <script src="assets/js/flowbite.min.js"></script>
+  <!-- main js -->
+  <script src="assets/js/app.js"></script>
+
+<script src="assets/js/homeOneChart.js"></script>
+
+</body>
+
+</html>

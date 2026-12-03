@@ -1,0 +1,1864 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Tailwind CSS Admin Dashboard HTML Template</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" sizes="16x16">
+  <!-- Inter font (bundled locally, no CDN) -->
+  <link rel="stylesheet" href="assets/css/lib/inter.css">
+  <!-- Phosphor icon font (bundled locally, no CDN) -->
+  <link rel="stylesheet" href="assets/css/lib/phosphor.css">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="assets/css/remixicon.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="assets/css/lib/dataTables.min.css">
+  <!-- Text Editor css -->
+  <link rel="stylesheet" href="assets/css/lib/editor-katex.min.css">
+  <link rel="stylesheet" href="assets/css/lib/editor.atom-one-dark.min.css">
+  <link rel="stylesheet" href="assets/css/lib/editor.quill.snow.css">
+  <!-- Date picker css -->
+  <link rel="stylesheet" href="assets/css/lib/flatpickr.min.css">
+  <!-- Calendar css -->
+  <link rel="stylesheet" href="assets/css/lib/full-calendar.css">
+  <!-- Vector Map css -->
+  <link rel="stylesheet" href="assets/css/lib/jquery-jvectormap-2.0.5.css">
+  <!-- Popup css -->
+  <link rel="stylesheet" href="assets/css/lib/magnific-popup.css">
+  <!-- Slick Slider css -->
+  <link rel="stylesheet" href="assets/css/lib/slick.css">
+  <!-- prism css -->
+  <link rel="stylesheet" href="assets/css/lib/prism.css">
+  <!-- file upload css -->
+  <link rel="stylesheet" href="assets/css/lib/file-upload.css">
+
+  <link rel="stylesheet" href="assets/css/lib/audioplayer.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-neutral-100 dark:bg-neutral-800 dark:text-white relative z-[1]">
+
+  <h1 class="sr-only">Admina - Admin Dashboard</h1>
+
+  <img src="assets/images/body-bg.png" alt="BG Image" class="absolute top-0 left-0 h-full w-full -z-10 dark:hidden">
+<!-- Mobile open button -->
+<button type="button" class="twin-mobile-toggle" aria-label="Open menu"><i class="ph ph-list"></i></button>
+<div class="twin-backdrop"></div>
+
+<!-- ===================== Twin Sidebar ===================== -->
+<aside class="twin-sidebar" aria-label="Primary navigation">
+
+    <!-- Icon rail -->
+    <div class="twin-rail">
+        <a href="index.html" class="twin-rail__brand" aria-label="Admina home">
+            <img src="assets/images/logo-icon.png" alt="Admina">
+        </a>
+
+        <div class="twin-rail__nav">
+            <button type="button" class="rail-icon active" data-menu="dashboards" aria-label="Dashboards"><i
+                    class="ph ph-house-simple"></i><span class="rail-tip">Dashboards</span></button>
+            <button type="button" class="rail-icon" data-menu="apps" aria-label="Applications"><i
+                    class="ph ph-squares-four"></i><span class="rail-tip">Applications</span></button>
+            <button type="button" class="rail-icon" data-menu="customers" aria-label="Customers"><i
+                    class="ph ph-users-three"></i><span class="rail-tip">Customers</span></button>
+            <button type="button" class="rail-icon" data-menu="products" aria-label="Products"><i
+                    class="ph ph-shopping-bag-open"></i><span class="rail-tip">Products</span></button>
+            <button type="button" class="rail-icon" data-menu="components" aria-label="Components"><i
+                    class="ph ph-cube"></i><span class="rail-tip">Components</span></button>
+            <button type="button" class="rail-icon" data-menu="forms" aria-label="Forms"><i
+                    class="ph ph-note-pencil"></i><span class="rail-tip">Forms</span></button>
+            <button type="button" class="rail-icon" data-menu="tables" aria-label="Tables"><i
+                    class="ph ph-table"></i><span class="rail-tip">Tables</span></button>
+            <button type="button" class="rail-icon" data-menu="charts" aria-label="Charts"><i
+                    class="ph ph-chart-line-up"></i><span class="rail-tip">Charts</span></button>
+            <button type="button" class="rail-icon" data-menu="auth" aria-label="Authentication"><i
+                    class="ph ph-shield-check"></i><span class="rail-tip">Authentication</span></button>
+        </div>
+
+        <div class="twin-rail__bottom">
+            <button type="button" class="rail-icon" data-menu="settings" aria-label="Settings"><i
+                    class="ph ph-gear-six"></i><span class="rail-tip">Settings</span></button>
+        </div>
+    </div>
+
+    <!-- Menu panel -->
+    <div class="twin-panel">
+        <div class="twin-panel__head">
+            <a href="index.html" class="twin-panel__logo" aria-label="Admina">Admina</a>
+        </div>
+
+        <div class="twin-panel__body">
+            <!-- Dashboards -->
+            <ul class="twin-menu active" data-menu="dashboards">
+                <li class=""><a href="index.html"><i class="ph ph-shopping-cart-simple"></i><span>E-commerce</span></a>
+                </li>
+                <li><a href="index-2.html"><i class="ph ph-chart-bar"></i><span>Analytics</span></a></li>
+                <li><a href="index-3.html"><i class="ph ph-currency-btc"></i><span>AI Crypto Trading</span></a></li>
+                <li><a href="index-4.html"><i class="ph ph-chart-pie-slice"></i><span>CRM</span></a></li>
+                <li><a href="index-5.html"><i class="ph ph-headset"></i><span>Help Desk</span></a></li>
+                <li><a href="index-6.html"><i class="ph ph-hand-coins"></i><span>Finance &amp; Banking</span></a></li>
+                <li><a href="index-7.html"><i class="ph ph-chart-line-up"></i><span>Investment</span></a></li>
+                <li><a href="index-8.html"><i class="ph ph-file-text"></i><span>Project Management</span></a></li>
+                <li><a href="index-9.html"><i class="ph ph-currency-eth"></i><span>Crypto</span></a></li>
+                <li><a href="index-10.html"><i class="ph ph-tag"></i><span>Sales</span></a></li>
+                <li><a href="index-11.html"><i class="ph ph-robot"></i><span>NFT</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="apps">
+                <li><a href="email.html"><i class="ph ph-envelope-simple"></i><span>Email</span></a></li>
+                <li><a href="chat-message.html"><i class="ph ph-chats-circle"></i><span>Chat</span></a></li>
+                <li><a href="calendar-main.html"><i class="ph ph-calendar-blank"></i><span>Calendar</span></a></li>
+                <li><a href="kanban.html"><i class="ph ph-kanban"></i><span>Kanban</span></a></li>
+                <li><a href="invoice-list.html"><i class="ph ph-receipt"></i><span>Invoice</span></a></li>
+                <li><a href="wallet.html"><i class="ph ph-wallet"></i><span>Wallet</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="customers">
+                <li><a href="users-list.html"><i class="ph ph-list-bullets"></i><span>Users List</span></a></li>
+                <li><a href="users-grid.html"><i class="ph ph-squares-four"></i><span>Users Grid</span></a></li>
+                <li><a href="add-user.html"><i class="ph ph-user-plus"></i><span>Add User</span></a></li>
+                <li><a href="view-profile.html"><i class="ph ph-user-circle"></i><span>View Profile</span></a></li>
+                <li><a href="users-role-permission.html"><i class="ph ph-shield-check"></i><span>Roles &amp;
+                            Access</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="products">
+                <li><a href="marketplace.html"><i class="ph ph-storefront"></i><span>Marketplace</span></a></li>
+                <li><a href="marketplace-details.html"><i class="ph ph-package"></i><span>Marketplace Details</span></a>
+                </li>
+                <li><a href="pricing.html"><i class="ph ph-tag"></i><span>Pricing</span></a></li>
+                <li><a href="invoice-add.html"><i class="ph ph-receipt"></i><span>Add Invoice</span></a></li>
+                <li><a href="payment-gateway.html"><i class="ph ph-credit-card"></i><span>Payment Gateway</span></a>
+                </li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="components">
+                <li><a href="alert.html"><i class="ph ph-warning-circle"></i><span>Alerts</span></a></li>
+                <li><a href="button.html"><i class="ph ph-cursor-click"></i><span>Buttons</span></a></li>
+                <li><a href="card.html"><i class="ph ph-cards"></i><span>Card</span></a></li>
+                <li><a href="tabs.html"><i class="ph ph-browsers"></i><span>Tabs</span></a></li>
+                <li><a href="badges.html"><i class="ph ph-seal-check"></i><span>Badges</span></a></li>
+                <li><a href="tooltip.html"><i class="ph ph-chat-teardrop-text"></i><span>Tooltip</span></a></li>
+                <li><a href="dropdown.html"><i class="ph ph-caret-circle-down"></i><span>Dropdown</span></a></li>
+                <li><a href="progress.html"><i class="ph ph-spinner-gap"></i><span>Progress</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="forms">
+                <li><a href="form.html"><i class="ph ph-textbox"></i><span>Input Forms</span></a></li>
+                <li><a href="form-layout.html"><i class="ph ph-rows"></i><span>Form Layout</span></a></li>
+                <li><a href="form-validation.html"><i class="ph ph-check-square"></i><span>Form Validation</span></a>
+                </li>
+                <li><a href="wizard.html"><i class="ph ph-steps"></i><span>Form Wizard</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="tables">
+                <li><a href="table-basic.html"><i class="ph ph-table"></i><span>Basic Table</span></a></li>
+                <li><a href="table-data.html"><i class="ph ph-grid-nine"></i><span>Data Table</span></a></li>
+                <li><a href="list.html"><i class="ph ph-list-dashes"></i><span>List</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="charts">
+                <li><a href="line-chart.html"><i class="ph ph-chart-line"></i><span>Line Chart</span></a></li>
+                <li><a href="column-chart.html"><i class="ph ph-chart-bar"></i><span>Column Chart</span></a></li>
+                <li><a href="pie-chart.html"><i class="ph ph-chart-pie"></i><span>Pie Chart</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="auth">
+                <li><a href="sign-in.html"><i class="ph ph-sign-in"></i><span>Sign In</span></a></li>
+                <li><a href="sign-up.html"><i class="ph ph-user-plus"></i><span>Sign Up</span></a></li>
+                <li><a href="forgot-password.html"><i class="ph ph-lock-key"></i><span>Forgot Password</span></a></li>
+            </ul>
+
+            <ul class="twin-menu" data-menu="settings">
+                <li><a href="company.html"><i class="ph ph-buildings"></i><span>Company</span></a></li>
+                <li><a href="notification.html"><i class="ph ph-bell"></i><span>Notification</span></a></li>
+                <li><a href="theme.html"><i class="ph ph-palette"></i><span>Theme</span></a></li>
+                <li><a href="currencies.html"><i class="ph ph-currency-circle-dollar"></i><span>Currencies</span></a>
+                </li>
+                <li><a href="language.html"><i class="ph ph-translate"></i><span>Languages</span></a></li>
+            </ul>
+        </div>
+
+        <div class="twin-panel__foot">
+            <div class="upgrade-card">
+                <span class="upgrade-card__art"><i class="ph ph-rocket-launch"></i></span>
+                <p class="upgrade-card__text">Upgrade to Pro and unlock advanced features.</p>
+                <a href="javascript:void(0)" class="upgrade-btn">Upgrade PRO</a>
+            </div>
+            <span class="twin-version">v1.0</span>
+        </div>
+    </div>
+</aside>
+<script>
+    (function () {
+        function initTwinSidebar() {
+            var sidebar = document.querySelector(".twin-sidebar");
+            if (!sidebar) return;
+
+            var icons = sidebar.querySelectorAll(".rail-icon[data-menu]");
+            var menus = sidebar.querySelectorAll(".twin-menu");
+            // The collapse button may live outside the sidebar (e.g. in the top
+            // navbar), so query the whole document rather than the sidebar.
+            var collapseBtn = document.querySelector(".twin-collapse");
+            var mobileToggle = document.querySelector(".twin-mobile-toggle");
+            var backdrop = document.querySelector(".twin-backdrop");
+
+            // Switch the visible menu when a rail icon is clicked.
+            icons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var key = btn.getAttribute("data-menu");
+
+                    icons.forEach(function (i) { i.classList.remove("active"); });
+                    menus.forEach(function (m) { m.classList.remove("active"); });
+
+                    btn.classList.add("active");
+                    var menu = sidebar.querySelector('.twin-menu[data-menu="' + key + '"]');
+                    if (menu) menu.classList.add("active");
+
+                    // Always reveal the panel when an icon is clicked.
+                    sidebar.classList.remove("is-collapsed");
+                    document.body.classList.remove("twin-collapsed");
+                });
+            });
+
+            // Collapse / expand the menu panel.
+            if (collapseBtn) {
+                collapseBtn.addEventListener("click", function () {
+                    var collapsed = sidebar.classList.toggle("is-collapsed");
+                    document.body.classList.toggle("twin-collapsed", collapsed);
+                });
+            }
+
+            // Mobile off-canvas.
+            function openMobile() { sidebar.classList.add("is-open"); backdrop.classList.add("show"); }
+            function closeMobile() { sidebar.classList.remove("is-open"); backdrop.classList.remove("show"); }
+            if (mobileToggle) mobileToggle.addEventListener("click", openMobile);
+            if (backdrop) backdrop.addEventListener("click", closeMobile);
+
+            // --- Auto-activate the menu item matching the current page ---
+            // e.g. on index-2.html the "CRM" link (and its rail icon + menu group)
+            // become active automatically.
+            var current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+            if (!current) current = "index.html";
+
+            var activeLink = null;
+            menus.forEach(function (menu) {
+                menu.querySelectorAll("a[href]").forEach(function (a) {
+                    a.parentElement.classList.remove("active");
+                    var href = a.getAttribute("href").split("/").pop().split("?")[0].split("#")[0].toLowerCase();
+                    if (href && href === current) activeLink = a;
+                });
+            });
+
+            if (activeLink) {
+                icons.forEach(function (i) { i.classList.remove("active"); });
+                menus.forEach(function (m) { m.classList.remove("active"); });
+
+                activeLink.parentElement.classList.add("active");
+
+                var parentMenu = activeLink.closest(".twin-menu");
+                if (parentMenu) {
+                    parentMenu.classList.add("active");
+                    var activeIcon = sidebar.querySelector(
+                        '.rail-icon[data-menu="' + parentMenu.getAttribute("data-menu") + '"]'
+                    );
+                    if (activeIcon) activeIcon.classList.add("active");
+                }
+            }
+        }
+
+        // Defer until the DOM is parsed — the collapse button may be defined
+        // later in the document (e.g. inside the navbar partial).
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initTwinSidebar);
+        } else {
+            initTwinSidebar();
+        }
+    })();
+</script>
+
+<main class="dashboard-main">
+  <div class="navbar-header border-b border-neutral-200 dark:border-neutral-600">
+  <div class="flex items-center justify-between gap-4">
+    <!-- ===== Left ===== -->
+    <div class="flex items-center gap-4">
+      <!-- Sidebar collapse toggle (desktop) — plain back-arrow icon -->
+      <button
+        type="button"
+        class="twin-collapse hidden items-center justify-center text-neutral-700 transition-colors hover:text-primary-600 xl:flex dark:text-neutral-300"
+        aria-label="Toggle sidebar"
+      >
+        <iconify-icon icon="ph:arrow-arc-left" class="text-2xl"></iconify-icon>
+      </button>
+
+      <!-- Search -->
+      <form class="relative hidden lg:block">
+        <input
+          type="text"
+          name="search"
+          placeholder="Search"
+          class="h-11 w-[24.25rem] rounded-full border border-neutral-200 bg-white ps-5 pe-14 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary-600 focus:outline-none dark:border-neutral-600 dark:bg-neutral-700 dark:text-white">
+        <button
+          type="submit"
+          class="absolute end-1.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-primary-600 text-white hover:bg-primary-700"
+          aria-label="Search"
+        >
+          <iconify-icon icon="ion:search-outline" class="text-base"></iconify-icon>
+        </button>
+      </form>
+    </div>
+
+    <!-- ===== Right ===== -->
+    <div class="flex items-center gap-3">
+      <!-- Chat / Message Dropdown -->
+      <button
+        data-dropdown-toggle="dropdownMessage"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        type="button"
+        aria-label="Messages"
+      >
+        <iconify-icon icon="ph:chat-circle-dots" class="text-xl"></iconify-icon>
+      </button>
+      <div
+        id="dropdownMessage"
+        class="z-10 hidden w-full max-w-[394px] overflow-hidden rounded-2xl bg-white shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="m-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+            Message
+          </h2>
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-white font-bold text-primary-600 dark:bg-neutral-600 dark:text-primary-500"
+            >05</span
+          >
+        </div>
+        <div class="scroll-sm !border-t-0">
+          <div class="max-h-[400px] overflow-y-auto">
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-3.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Robiul Hasan</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-4.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Kathryn Murphy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-5.png"
+                    alt="Joseph image">
+                  <span
+                    class="absolute bottom-[2px] end-[2px] h-2.5 w-2.5 rounded-full border border-white bg-success-500 dark:border-neutral-600"
+                  ></span>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Kathryn Murphy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">hey! there i'm...</p>
+                </div>
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-1">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">12:30 PM</span>
+                <span
+                  class="flex h-4 w-4 items-center justify-center rounded-full bg-warning-600 text-xs text-white"
+                  >8</span
+                >
+              </div>
+            </a>
+          </div>
+          <div class="px-4 py-3 text-center">
+            <a
+              href="javascript:void(0)"
+              class="text-center font-semibold text-primary-600 hover:underline dark:text-primary-500"
+              >See All Message
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Theme Toggle -->
+      <button
+        type="button"
+        id="theme-toggle"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        aria-label="Toggle theme"
+      >
+        <span id="theme-toggle-dark-icon" class="hidden">
+          <i class="ri-moon-line text-xl"></i>
+        </span>
+        <span id="theme-toggle-light-icon" class="hidden">
+          <i class="ri-sun-line text-xl"></i>
+        </span>
+      </button>
+
+      <!-- Notification Dropdown -->
+      <div class="relative">
+        <button
+          data-dropdown-toggle="dropdownNotification"
+          class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+          type="button"
+          aria-label="Notifications"
+        >
+          <iconify-icon icon="iconoir:bell" class="text-xl"></iconify-icon>
+        </button>
+        <span
+          class="pointer-events-none absolute -end-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-white bg-danger-600 text-[10px] font-bold text-white dark:border-dark-2"
+          >2</span
+        >
+      </div>
+      <div
+        id="dropdownNotification"
+        class="z-10 hidden w-full max-w-[394px] overflow-hidden rounded-2xl bg-white shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="m-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+            Notification
+          </h2>
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-full bg-white font-bold text-primary-600 dark:bg-neutral-600 dark:text-primary-500"
+            >05</span
+          >
+        </div>
+        <div class="scroll-sm !border-t-0">
+          <div class="max-h-[400px] overflow-y-auto">
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-success-200 text-success-600 dark:bg-success-600/25 dark:text-success-500"
+                >
+                  <iconify-icon icon="bitcoin-icons:verify-outline" class="text-2xl"></iconify-icon>
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Congratulations</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    Your profile has been Verified. Your profile has been Verified
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0">
+                  <img
+                    class="h-11 w-11 rounded-full"
+                    src="assets/images/notification/profile-4.png"
+                    alt="Joseph image">
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Ronald Richards</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    You can stitch between artboards
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+            <a
+              href="javascript:void(0)"
+              class="flex justify-between gap-1 px-4 py-3 hover:bg-neutral-100 dark:hover:bg-neutral-600"
+            >
+              <div class="flex items-center gap-3">
+                <div
+                  class="relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-600 dark:bg-primary-600/25 dark:text-primary-500"
+                >
+                  AM
+                </div>
+                <div>
+                  <h2 class="mb-1 text-sm font-semibold text-neutral-900 dark:text-white">Arlene McCoy</h2>
+                  <p class="mb-0 line-clamp-1 text-sm text-neutral-500 dark:text-neutral-400">
+                    Invite you to prototyping
+                  </p>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <span class="text-sm text-neutral-500 dark:text-neutral-400">23 Mins ago</span>
+              </div>
+            </a>
+          </div>
+          <div class="px-4 py-3 text-center">
+            <a
+              href="javascript:void(0)"
+              class="text-center font-semibold text-primary-600 hover:underline dark:text-primary-500"
+              >See All Notification
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <a
+        href="company.html"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 transition-colors hover:border-primary-600 hover:text-primary-600 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+        aria-label="Settings"
+      >
+        <iconify-icon icon="solar:settings-linear" class="text-xl"></iconify-icon>
+      </a>
+
+      <!-- Profile Dropdown -->
+      <button
+        data-dropdown-toggle="dropdownProfile"
+        class="flex items-center gap-2.5"
+        type="button"
+      >
+        <img
+          src="assets/images/user.png"
+          alt="image"
+          class="h-11 w-11 rounded-full object-cover">
+        <span class="hidden text-start leading-tight md:block">
+          <span class="block text-sm font-semibold text-neutral-900 dark:text-white">Robert Fox</span>
+          <span class="block text-xs text-neutral-500 dark:text-neutral-400">Admin</span>
+        </span>
+        <iconify-icon
+          icon="lucide:chevron-down"
+          class="hidden text-lg text-neutral-500 dark:text-neutral-400 md:inline-block"
+        ></iconify-icon>
+      </button>
+      <div
+        id="dropdownProfile"
+        class="dropdown-menu-sm z-10 hidden rounded-lg bg-white p-3 shadow-lg dark:bg-neutral-700"
+      >
+        <div
+          class="mb-4 flex items-center justify-between gap-2 rounded-lg bg-primary-50 px-4 py-3 dark:bg-primary-600/25"
+        >
+          <div>
+            <h2 class="mb-0 text-lg font-semibold text-neutral-900 dark:text-white">
+              Robert Fox
+            </h2>
+            <span class="text-neutral-500 dark:text-neutral-400">Admin</span>
+          </div>
+          <button type="button" class="hover:text-danger-600 dark:text-white">
+            <iconify-icon icon="radix-icons:cross-1" class="icon text-xl"></iconify-icon>
+          </button>
+        </div>
+
+        <div class="scroll-sm max-h-[400px] overflow-y-auto pe-2">
+          <ul class="flex flex-col">
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="view-profile.html"
+              >
+                <iconify-icon icon="solar:user-linear" class="icon text-xl"></iconify-icon>
+                My Profile</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="email.html"
+              >
+                <iconify-icon icon="tabler:message-check" class="icon text-xl"></iconify-icon>
+                Inbox</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-primary-600 dark:text-white"
+                href="company.html"
+              >
+                <iconify-icon icon="icon-park-outline:setting-two" class="icon text-xl"></iconify-icon>
+                Setting</a
+              >
+            </li>
+            <li>
+              <a
+                class="flex items-center gap-4 px-0 py-2 text-black hover:text-danger-600 dark:text-white"
+                href="javascript:void(0)"
+              >
+                <iconify-icon icon="lucide:power" class="icon text-xl"></iconify-icon>
+                Log Out</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div class="dashboard-main-body">
+
+    <div class="grid grid-cols-12 gap-5">
+
+      <!-- ===== Project stat cards (2x2) ===== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+          <div class="bg-white dark:bg-dark-2 px-6 py-10 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h2 class="text-neutral-500 dark:text-neutral-400 font-medium text-base mb-0">Total Projects</h2>
+              <button type="button" data-dropdown-toggle="ddSt1"
+                class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><i
+                  class="ph ph-dots-three text-xl"></i></button>
+              <div id="ddSt1"
+                class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button><button
+                  type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">Edit</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h2 class="text-2xl font-bold mb-0 text-neutral-900 dark:text-white">845</h2>
+              <span
+                class="w-12 h-12 bg-primary-50 dark:bg-primary-600/10 text-primary-600 rounded-full flex items-center justify-center shrink-0 text-2xl dark:text-primary-500"><i
+                  class="ph ph-file-text"></i></span>
+            </div>
+            <div class="flex items-center gap-1 text-sm"><span
+                class="text-primary-600 font-semibold flex items-center gap-1 dark:text-primary-500"><i class="ph ph-trend-up"></i>92.4%
+                Avg</span><span class="text-neutral-500 dark:text-neutral-400 font-normal">Since last month</span></div>
+          </div>
+
+          <div class="bg-white dark:bg-dark-2 px-6 py-10 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h2 class="text-neutral-500 dark:text-neutral-400 font-medium text-base mb-0">Active Projects</h2>
+              <button type="button" data-dropdown-toggle="ddSt2"
+                class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><i
+                  class="ph ph-dots-three text-xl"></i></button>
+              <div id="ddSt2"
+                class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button><button
+                  type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">Edit</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h2 class="text-2xl font-bold mb-0 text-neutral-900 dark:text-white">125</h2>
+              <span
+                class="w-12 h-12 bg-success-50 dark:bg-success-600/10 text-success-600 rounded-full flex items-center justify-center shrink-0 text-2xl dark:text-success-500"><i
+                  class="ph ph-device-mobile-speaker"></i></span>
+            </div>
+            <div class="flex items-center gap-1 text-sm"><span
+                class="text-warning-600 font-semibold flex items-center gap-1 dark:text-warning-500"><i class="ph ph-arrows-down-up"></i>60.2%
+                Avg</span><span class="text-neutral-500 dark:text-neutral-400 font-normal">Since last month</span></div>
+          </div>
+
+          <div class="bg-white dark:bg-dark-2 px-6 py-10 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h2 class="text-neutral-500 dark:text-neutral-400 font-medium text-base mb-0">Completed Projects</h2>
+              <button type="button" data-dropdown-toggle="ddSt3"
+                class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><i
+                  class="ph ph-dots-three text-xl"></i></button>
+              <div id="ddSt3"
+                class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button><button
+                  type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">Edit</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h2 class="text-2xl font-bold mb-0 text-neutral-900 dark:text-white">240</h2>
+              <span
+                class="w-12 h-12 bg-warning-50 dark:bg-warning-600/10 text-warning-600 rounded-full flex items-center justify-center shrink-0 text-2xl dark:text-warning-500"><i
+                  class="ph ph-bank"></i></span>
+            </div>
+            <div class="flex items-center gap-1 text-sm"><span
+                class="text-danger-600 font-semibold flex items-center gap-1 dark:text-danger-500"><i class="ph ph-trend-down"></i>09.4%
+                Avg</span><span class="text-neutral-500 dark:text-neutral-400 font-normal">Since last month</span></div>
+          </div>
+
+          <div class="bg-white dark:bg-dark-2 px-6 py-10 rounded-[20px] h-full">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h2 class="text-neutral-500 dark:text-neutral-400 font-medium text-base mb-0">Total Members</h2>
+              <button type="button" data-dropdown-toggle="ddSt4"
+                class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><i
+                  class="ph ph-dots-three text-xl"></i></button>
+              <div id="ddSt4"
+                class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                <button type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button><button
+                  type="button"
+                  class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">Edit</button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h2 class="text-2xl font-bold mb-0 text-neutral-900 dark:text-white">72</h2>
+              <span
+                class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 text-danger-600 rounded-full flex items-center justify-center shrink-0 text-2xl dark:text-danger-500"><i
+                  class="ph ph-users-three"></i></span>
+            </div>
+            <div class="flex items-center gap-1 text-sm"><span
+                class="text-success-600 font-semibold flex items-center gap-1 dark:text-success-500"><i class="ph ph-trend-down"></i>44.7%
+                Avg</span><span class="text-neutral-500 dark:text-neutral-400 font-normal">Since last month</span></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ===== Projects Roadmap ===== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 bg-info-50 dark:bg-info-600/10 border border-info-200 dark:border-info-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-target text-info-600 text-2xl dark:text-info-500"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Projects Roadmap</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">A comprehensive overview of our
+                  upcoming projects and their timelines.</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option>
+              <option>This Month</option>
+              <option>This Year</option>
+            </select>
+          </div>
+          <div id="projectsRoadmapChart"></div>
+        </div>
+      </div>
+
+      <!-- ===== All Projects ===== -->
+      <div class="col-span-12 2xl:col-span-8">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 border border-danger-200 dark:border-danger-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-chart-pie-slice text-danger-600 text-2xl dark:text-danger-500"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">All Projects</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Manage and collaborate on all your
+                  projects from start to finish in one place.</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option>
+              <option>This Month</option>
+              <option>This Year</option>
+            </select>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-max" id="allProjectsTable">
+              <thead>
+                <tr>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    ID <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Project Name | Client <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Start Date <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    End Date <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Budget <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Status <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Action <i class="ph ph-arrows-down-up ms-1"></i></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#546</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Product development</h2><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">Vandhana Enterprises</span>
+                  </td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">25 May 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">05 Dec 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="830.92">$
+                    830.92</td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-1.5 font-medium text-sm dark:text-danger-500">Cancelled</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddPr1"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddPr1"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#435</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Python upgrade</h2><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">XYZ Enterprises</span>
+                  </td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">25 May 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">05 Dec 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="783.83">$
+                    783.83</td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-success-200 dark:border-success-600/20 text-success-600 px-4 py-1.5 font-medium text-sm dark:text-success-500">Completed</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddPr2"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddPr2"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#324</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Project alpho</h2><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">Shell Enterprises</span>
+                  </td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">25 May 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">05 Dec 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="832">$ 832</td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-1.5 font-medium text-sm dark:text-danger-500">Cancelled</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddPr3"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddPr3"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#456</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Hotel management system</h2>
+                    <span class="text-xs text-neutral-500 dark:text-neutral-400">AR Traders</span>
+                  </td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">25 May 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">05 Dec 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="45.99">$ 45.99
+                  </td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-warning-200 dark:border-warning-600/20 text-warning-600 px-4 py-1.5 font-medium text-sm dark:text-warning-500">In
+                      Progress</span></td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddPr4"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddPr4"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#213</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Product development</h2><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">Honda Enterprises</span>
+                  </td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">25 May 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">05 Dec 2026</td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="837.92">$
+                    837.92</td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-primary-200 dark:border-primary-600/20 text-primary-600 px-4 py-1.5 font-medium text-sm dark:text-primary-500">Pending</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddPr5"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddPr5"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div
+            class="flex items-center justify-between gap-2 mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <label class="inline-flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" id="allProjectsDenseSwitch" class="sr-only peer">
+              <span
+                class="block relative w-11 h-6 bg-neutral-200 dark:bg-neutral-600 rounded-full peer-checked:bg-primary-600 after:content-[''] after:absolute after:top-0.5 after:start-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full">
+              </span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Dense</span>
+            </label>
+            <div class="flex items-center gap-4 flex-wrap">
+              <div class="flex items-center gap-2"><span class="text-neutral-500 dark:text-neutral-400 text-sm">Rows per
+                  page:</span><select
+                  class="w-auto border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 rounded bg-white dark:bg-dark-2 text-sm py-1 px-2">
+                  <option>7</option>
+                  <option>25</option>
+                  <option>50</option>
+                </select></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">1–7 of 1000</span>
+              <div class="flex items-center gap-1"><button
+                  class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i
+                    class="ph ph-caret-left text-lg"></i></button><button
+                  class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i
+                    class="ph ph-caret-right text-lg"></i></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Projects Progress ===== -->
+      <div class="col-span-12 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 bg-lilac-50 dark:bg-lilac-600/10 border border-lilac-100 dark:border-lilac-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-chart-bar text-lilac-600 text-2xl"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Projects Progress</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Monitoring project status.</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option>
+              <option>This Month</option>
+              <option>This Year</option>
+            </select>
+          </div>
+
+          <div class="relative flex justify-center my-3">
+            <div id="projectsProgressChart"></div>
+            <div
+              class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center rounded-full bg-neutral-50 dark:bg-neutral-700 flex flex-col items-center justify-center"
+              style="width:130px; height:130px;">
+              <h2 class="text-2xl font-bold mb-0 text-neutral-900 dark:text-white">4576</h2>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Total Projects</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4 mt-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                  style="background:#facc15;"></span><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">In Progress</span></div><span
+                class="text-neutral-900 dark:text-white text-sm font-semibold">48%</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                  style="background:#06b6d4;"></span><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Pending</span></div><span
+                class="text-neutral-900 dark:text-white text-sm font-semibold">12%</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                  style="background:#22c55e;"></span><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Completed</span></div><span
+                class="text-neutral-900 dark:text-white text-sm font-semibold">25%</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                  style="background:#f87171;"></span><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Cancelled</span></div><span
+                class="text-neutral-900 dark:text-white text-sm font-semibold">15%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Working Schedule ===== -->
+      <div class="col-span-12 lg:col-span-6 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-center justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <span
+                class="w-11 h-11 bg-lilac-50 dark:bg-lilac-600/10 text-lilac-600 rounded-full flex items-center justify-center shrink-0 text-xl"><i
+                  class="ph ph-clock"></i></span>
+              <div>
+                <h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">Working Schedule</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-xs font-normal">Project status updates.</span>
+              </div>
+            </div>
+            <a href="javascript:void(0)"
+              class="bg-white dark:bg-dark-2 border border-primary-600 text-primary-600 hover:bg-primary-100 rounded-full px-4 py-2 text-sm font-medium dark:text-primary-500">Add
+              New Event</a>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span id="scheduleMonthLabel"
+              class="inline-flex items-center gap-1 font-semibold text-neutral-900 dark:text-white text-base"></span>
+            <div class="flex items-center gap-2">
+              <button type="button" id="schedulePrevMonth"
+                class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"
+                aria-label="Previous month"><i class="ph ph-caret-left"></i></button>
+              <button type="button" id="scheduleNextMonth"
+                class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"
+                aria-label="Next month"><i class="ph ph-caret-right"></i></button>
+            </div>
+          </div>
+
+          <div class="schedule-calendar mb-5" id="scheduleCalendar">
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">Su</span>
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">Mo</span>
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">Tu</span>
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">We</span>
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">Th</span>
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">Fr</span>
+            <span class="text-center text-xs font-semibold text-neutral-500 dark:text-neutral-400 py-1.5">Sa</span>
+          </div>
+
+          <div class="border-l-[3px] pl-3.5 mb-4" style="border-color:#8b5cf6;">
+            <div class="flex items-center justify-between gap-2 mb-1"><span
+                class="text-neutral-900 dark:text-white font-bold text-sm">08:30-10:30</span><a
+                href="javascript:void(0)" class="text-primary-600 text-xs font-medium dark:text-primary-500">View Details <i
+                  class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+            <h2 class="text-sm font-semibold mb-1 text-neutral-900 dark:text-white">UI/UX Design SaaS Software Project
+              Meeting</h2>
+            <span class="text-xs text-neutral-500 dark:text-neutral-400">Lead By <span
+                class="text-primary-600 font-medium dark:text-primary-500">Darrell Steward</span></span>
+          </div>
+          <div class="border-l-[3px] pl-3.5 mb-4" style="border-color:#facc15;">
+            <div class="flex items-center justify-between gap-2 mb-1"><span
+                class="text-neutral-900 dark:text-white font-bold text-sm">08:30-10:30</span><a
+                href="javascript:void(0)" class="text-primary-600 text-xs font-medium dark:text-primary-500">View Details <i
+                  class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+            <h2 class="text-sm font-semibold mb-1 text-neutral-900 dark:text-white">UI/UX Design SaaS Software Project
+              Meeting</h2>
+            <span class="text-xs text-neutral-500 dark:text-neutral-400">Lead By <span
+                class="text-primary-600 font-medium dark:text-primary-500">Darrell Steward</span></span>
+          </div>
+          <div class="border-l-[3px] pl-3.5 mb-4" style="border-color:#22c55e;">
+            <div class="flex items-center justify-between gap-2 mb-1"><span
+                class="text-neutral-900 dark:text-white font-bold text-sm">08:30-10:30</span><a
+                href="javascript:void(0)" class="text-primary-600 text-xs font-medium dark:text-primary-500">View Details <i
+                  class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+            <h2 class="text-sm font-semibold mb-1 text-neutral-900 dark:text-white">UI/UX Design SaaS Software Project
+              Meeting</h2>
+            <span class="text-xs text-neutral-500 dark:text-neutral-400">Lead By <span
+                class="text-primary-600 font-medium dark:text-primary-500">Darrell Steward</span></span>
+          </div>
+          <div class="border-l-[3px] pl-3.5" style="border-color:#f87171;">
+            <div class="flex items-center justify-between gap-2 mb-1"><span
+                class="text-neutral-900 dark:text-white font-bold text-sm">08:30-10:30</span><a
+                href="javascript:void(0)" class="text-primary-600 text-xs font-medium dark:text-primary-500">View Details <i
+                  class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+            <h2 class="text-sm font-semibold mb-1 text-neutral-900 dark:text-white">UI/UX Design SaaS Software Project
+              Meeting</h2>
+            <span class="text-xs text-neutral-500 dark:text-neutral-400">Lead By <span
+                class="text-primary-600 font-medium dark:text-primary-500">Darrell Steward</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Team Members ===== -->
+      <div class="col-span-12 lg:col-span-6 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <span
+                class="w-11 h-11 bg-info-50 dark:bg-info-600/10 text-info-600 rounded-full flex items-center justify-center shrink-0 text-xl dark:text-info-500"><i
+                  class="ph ph-users-three"></i></span>
+              <div>
+                <h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">Team Members</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-xs font-normal">Team member's task progress</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option>
+              <option>This Month</option>
+            </select>
+          </div>
+
+          <div class="flex items-center gap-3 bg-neutral-50 dark:bg-neutral-700 rounded-lg px-4 py-3 mb-2">
+            <span class="text-neutral-500 dark:text-neutral-400 text-xs font-semibold grow">Client</span>
+            <span class="text-neutral-500 dark:text-neutral-400 text-xs font-semibold w-[70px]">Hours</span>
+            <span class="text-neutral-500 dark:text-neutral-400 text-xs font-semibold w-[52px]">Status</span>
+          </div>
+
+          <div class="grow max-h-[705px] overflow-y-auto pr-1.5 divide-y divide-neutral-100 dark:divide-neutral-700">
+            <div class="flex items-center gap-3 py-2 px-2 rounded-[10px]">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img1.png"
+                  alt="Fülöp Kata" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Fülöp Kata</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Project Manager</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">120 hrs</span>
+              <div id="teamProgress1" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img2.png"
+                  alt="Molnár Fruzsina" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Molnár Fruzsina</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Scrum Master</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">85 hrs</span>
+              <div id="teamProgress2" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img3.png"
+                  alt="Molnár Fruzsina" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Molnár Fruzsina</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Team Leader</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">85 hrs</span>
+              <div id="teamProgress3" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img4.png"
+                  alt="Molnár Fruzsina" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Molnár Fruzsina</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Software Developer</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">85 hrs</span>
+              <div id="teamProgress4" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img5.png"
+                  alt="Molnár Fruzsina" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Molnár Fruzsina</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Software Tester</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">85 hrs</span>
+              <div id="teamProgress5" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img6.png"
+                  alt="Nagy Timea" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Nagy Timea</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">UI/UX Designer</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">96 hrs</span>
+              <div id="teamProgress6" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img7.png"
+                  alt="Dudás Nikolett" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Dudás Nikolett</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Software Tester</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">45 hrs</span>
+              <div id="teamProgress7" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img8.png"
+                  alt="Dudás Nikolett" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Dudás Nikolett</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Software Development</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">74 hrs</span>
+              <div id="teamProgress8" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img9.png"
+                  alt="Dudás Nikolett" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Dudás Nikolett</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Software Developer</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">85 hrs</span>
+              <div id="teamProgress9" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img10.png"
+                  alt="Dudás Nikolett" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Dudás Nikolett</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Software Tester</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">45 hrs</span>
+              <div id="teamProgress10" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img11.png"
+                  alt="Dudás Nikolett" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Dudás Nikolett</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Ethical Hacker</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">15 hrs</span>
+              <div id="teamProgress11" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+            <div class="flex items-center gap-3 py-2 px-2">
+              <div class="flex items-center gap-2.5 grow min-w-0"><img src="assets/images/homes/recent-order-img1.png"
+                  alt="Kiss Laura" class="w-9 h-9 rounded-full shrink-0">
+                <div class="min-w-0">
+                  <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white truncate">Kiss Laura</h2><span
+                    class="text-xs text-neutral-500 dark:text-neutral-400">Ethical Hacker</span>
+                </div>
+              </div><span class="text-sm font-medium text-neutral-900 dark:text-white w-[70px]">97 hrs</span>
+              <div id="teamProgress12" class="w-12 shrink-0 flex justify-center"></div>
+            </div>
+          </div>
+
+          <div class="mt-4"><a href="javascript:void(0)"
+              class="inline-flex items-center gap-1 text-primary-600 hover:text-primary-800 text-sm font-medium dark:text-primary-500">See All
+              Members <i class="ph-bold ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+        </div>
+      </div>
+
+      <!-- ===== Chat Projects User ===== -->
+      <div class="col-span-12 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full flex flex-col">
+          <div
+            class="flex items-center justify-between gap-2 pb-4 mb-4 border-b border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <div class="flex items-center gap-3">
+              <span
+                class="w-11 h-11 bg-success-50 dark:bg-success-600/10 text-success-600 rounded-full flex items-center justify-center shrink-0 text-xl dark:text-success-500"><i
+                  class="ph ph-chat-circle-dots"></i></span>
+              <div>
+                <h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">Chat Projects User</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-xs font-normal">2025-11-10 09:15 AM</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Jenny Wilson</option>
+              <option>Darrell Steward</option>
+            </select>
+          </div>
+
+          <div class="grow max-h-[720px] overflow-y-auto pr-1.5">
+            <div class="flex gap-2.5 mb-4">
+              <img src="assets/images/users/user1.png" alt="Eleanor" class="w-8 h-8 rounded-full shrink-0">
+              <div class="max-w-[80%]">
+                <span class="text-xs text-neutral-500 dark:text-neutral-400 block mb-1">Eleanor, 9 hours ago</span>
+                <div
+                  class="bg-[#fef9e7] dark:bg-warning-600/10 rounded-xl rounded-tl-none px-3.5 py-2.5 text-sm text-neutral-700 dark:text-neutral-200">
+                  Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                <div class="flex items-center gap-3 mt-1 text-neutral-500 dark:text-neutral-400 text-sm"><i
+                    class="ph ph-smiley"></i><i class="ph ph-trash"></i><i class="ph ph-share-fat"></i></div>
+              </div>
+            </div>
+            <div class="flex gap-2.5 justify-end mb-4">
+              <div class="max-w-[80%]">
+                <span class="text-xs text-neutral-500 dark:text-neutral-400 block mb-1 text-right">8 hours ago</span>
+                <div
+                  class="bg-neutral-100 dark:bg-neutral-700 rounded-xl rounded-tr-none px-3.5 py-2.5 text-sm text-neutral-700 dark:text-neutral-200">
+                  Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</div>
+                <div class="flex items-center justify-end gap-3 mt-1 text-neutral-500 dark:text-neutral-400 text-sm"><i
+                    class="ph ph-smiley"></i><i class="ph ph-trash"></i><i class="ph ph-share-fat"></i></div>
+              </div>
+            </div>
+            <div class="flex gap-2.5 mb-4">
+              <img src="assets/images/users/user2.png" alt="Eleanor" class="w-8 h-8 rounded-full shrink-0">
+              <div class="max-w-[80%]">
+                <span class="text-xs text-neutral-500 dark:text-neutral-400 block mb-1">Eleanor, 6 hours ago</span>
+                <div
+                  class="bg-[#fef9e7] dark:bg-warning-600/10 rounded-xl rounded-tl-none px-3.5 py-2.5 text-sm text-neutral-700 dark:text-neutral-200">
+                  When an unknown printer took a galley of type and scrambled it to make a type specimen book. It is a
+                  long established fact that a reader will be distracted by the readable content of a page when looking
+                  at its layout.</div>
+                <div class="flex items-center gap-3 mt-1 text-neutral-500 dark:text-neutral-400 text-sm"><i
+                    class="ph ph-smiley"></i><i class="ph ph-trash"></i><i class="ph ph-share-fat"></i></div>
+              </div>
+            </div>
+            <div class="flex gap-2.5 justify-end mb-4">
+              <div class="max-w-[80%]">
+                <span class="text-xs text-neutral-500 dark:text-neutral-400 block mb-1 text-right">8 hours ago</span>
+                <div
+                  class="bg-neutral-100 dark:bg-neutral-700 rounded-xl rounded-tr-none px-3.5 py-2.5 text-sm text-neutral-700 dark:text-neutral-200">
+                  Lorem Ipsum has been the industry's standard dummy</div>
+                <div class="flex items-center justify-end gap-3 mt-1 text-neutral-500 dark:text-neutral-400 text-sm"><i
+                    class="ph ph-smiley"></i><i class="ph ph-trash"></i><i class="ph ph-share-fat"></i></div>
+              </div>
+            </div>
+            <div class="flex gap-2.5 mb-4">
+              <img src="assets/images/users/user1.png" alt="Eleanor" class="w-8 h-8 rounded-full shrink-0">
+              <div class="max-w-[80%]">
+                <span class="text-xs text-neutral-500 dark:text-neutral-400 block mb-1">Eleanor, 8 hours ago</span>
+                <div
+                  class="bg-[#fef9e7] dark:bg-warning-600/10 rounded-xl rounded-tl-none px-3.5 py-2.5 text-sm text-neutral-700 dark:text-neutral-200">
+                  It is a long established fact that a reader will be distracted by the readable content of a page when
+                  looking at its layout.</div>
+              </div>
+            </div>
+            <div class="flex gap-2.5 justify-end">
+              <div class="max-w-[80%]">
+                <span class="text-xs text-neutral-500 dark:text-neutral-400 block mb-1 text-right">1 hours ago</span>
+                <div
+                  class="bg-neutral-100 dark:bg-neutral-700 rounded-xl rounded-tr-none px-3.5 py-2.5 text-sm text-neutral-700 dark:text-neutral-200">
+                  <span class="font-semibold block mb-1">Thanks a lot...</span>It is a long established fact that a
+                  reader will be distracted by the readable content of a page when looking at its layout.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-2 mt-4">
+            <input type="text"
+              class="bg-neutral-50 dark:bg-neutral-700 border border-neutral-200 dark:border-neutral-600 text-neutral-900 dark:text-white rounded-full px-5 py-3 text-sm w-full focus:outline-none"
+              placeholder="Say Something...">
+            <button type="button"
+              class="bg-primary-600 hover:bg-primary-700 text-white rounded-full px-5 py-3 inline-flex items-center gap-2 text-sm font-medium shrink-0">Send
+              <i class="ph ph-paper-plane-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Projects Analysis ===== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 bg-lilac-50 dark:bg-lilac-600/10 border border-lilac-100 dark:border-lilac-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-chart-line text-lilac-600 text-2xl"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Projects Analysis</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Summary of project results for
+                  informed decisions.</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option>
+              <option>This Month</option>
+              <option>This Year</option>
+            </select>
+          </div>
+
+          <div id="projectsAnalysisChart"></div>
+
+          <div class="flex items-center justify-center flex-wrap gap-5 mt-3">
+            <div class="flex items-center gap-2"><span
+                class="w-2.5 h-2.5 rounded-full shrink-0 bg-primary-600"></span><span
+                class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Projects</span></div>
+            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                style="background:#22c55e;"></span><span
+                class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Progress</span></div>
+            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                style="background:#facc15;"></span><span
+                class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Tasks</span></div>
+            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0"
+                style="background:#f87171;"></span><span
+                class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Revenue</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== To Do List ===== -->
+      <div class="col-span-12 2xl:col-span-6">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 border border-danger-200 dark:border-danger-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-list-checks text-danger-600 text-2xl dark:text-danger-500"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">To Do List</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Organize tasks efficiently with
+                  this handy to-do list.</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>This Week</option>
+              <option>This Month</option>
+              <option>This Year</option>
+            </select>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-max" id="toDoListTable">
+              <thead>
+                <tr>
+                  <th class="py-4 px-5 w-5"><input
+                      class="w-4 h-4 rounded border-neutral-300 dark:border-neutral-600 text-primary-600 focus:ring-0 cursor-pointer dark:text-primary-500"
+                      type="checkbox" id="toDoCheckAll"></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Task ID <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Task Description | Assigned To <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Priority | Due Date <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Status <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th
+                    class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">
+                    Action <i class="ph ph-arrows-down-up ms-1"></i></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5"><input
+                      class="w-4 h-4 rounded border-neutral-300 dark:border-neutral-600 text-primary-600 focus:ring-0 cursor-pointer dark:text-primary-500"
+                      type="checkbox"></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#546</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Hotel management system</h2>
+                    <span class="text-xs text-neutral-500 dark:text-neutral-400">Devon Lane</span>
+                  </td>
+                  <td class="py-3 px-5"><span
+                      class="block text-sm font-semibold text-neutral-900 dark:text-white leading-none mb-1">High</span><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">12/08/26</span></td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-1.5 font-medium text-sm dark:text-danger-500">Cancelled</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddTd1"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddTd1"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5"><input
+                      class="w-4 h-4 rounded border-neutral-300 dark:border-neutral-600 text-primary-600 focus:ring-0 cursor-pointer dark:text-primary-500"
+                      type="checkbox"></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#435</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Python upgrade</h2><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">Kristin Watson</span>
+                  </td>
+                  <td class="py-3 px-5"><span
+                      class="block text-sm font-semibold text-neutral-900 dark:text-white leading-none mb-1">Medium</span><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">12/08/26</span></td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-success-200 dark:border-success-600/20 text-success-600 px-4 py-1.5 font-medium text-sm dark:text-success-500">Completed</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddTd2"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddTd2"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5"><input
+                      class="w-4 h-4 rounded border-neutral-300 dark:border-neutral-600 text-primary-600 focus:ring-0 cursor-pointer dark:text-primary-500"
+                      type="checkbox"></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#324</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Schedule meeting with Fila</h2>
+                    <span class="text-xs text-neutral-500 dark:text-neutral-400">Dianne Russell</span>
+                  </td>
+                  <td class="py-3 px-5"><span
+                      class="block text-sm font-semibold text-neutral-900 dark:text-white leading-none mb-1">Low</span><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">12/08/26</span></td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-1.5 font-medium text-sm dark:text-danger-500">Cancelled</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddTd3"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddTd3"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5"><input
+                      class="w-4 h-4 rounded border-neutral-300 dark:border-neutral-600 text-primary-600 focus:ring-0 cursor-pointer dark:text-primary-500"
+                      type="checkbox"></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#456</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Next JS upgrade</h2><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">Robert Fox</span>
+                  </td>
+                  <td class="py-3 px-5"><span
+                      class="block text-sm font-semibold text-neutral-900 dark:text-white leading-none mb-1">High</span><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">12/08/26</span></td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-warning-200 dark:border-warning-600/20 text-warning-600 px-4 py-1.5 font-medium text-sm dark:text-warning-500">In
+                      Progress</span></td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddTd4"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddTd4"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-neutral-700">
+                  <td class="py-3 px-5"><input
+                      class="w-4 h-4 rounded border-neutral-300 dark:border-neutral-600 text-primary-600 focus:ring-0 cursor-pointer dark:text-primary-500"
+                      type="checkbox"></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#213</td>
+                  <td class="py-3 px-5">
+                    <h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Send proposal to APR Ltd</h2>
+                    <span class="text-xs text-neutral-500 dark:text-neutral-400">Jerome Bell</span>
+                  </td>
+                  <td class="py-3 px-5"><span
+                      class="block text-sm font-semibold text-neutral-900 dark:text-white leading-none mb-1">Medium</span><span
+                      class="text-xs text-neutral-500 dark:text-neutral-400">12/08/26</span></td>
+                  <td class="py-3 px-5"><span
+                      class="inline-flex rounded-full border border-info-200 dark:border-info-600/20 text-info-600 px-4 py-1.5 font-medium text-sm dark:text-info-500">Pending</span>
+                  </td>
+                  <td class="py-3 px-5"><button type="button" data-dropdown-toggle="ddTd5"
+                      class="text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                        icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                    <div id="ddTd5"
+                      class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                      <button type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="hugeicons:view" class="text-lg leading-none"></iconify-icon>View</button><button
+                        type="button"
+                        class="w-full flex items-center gap-2.5 px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white"><iconify-icon
+                          icon="lucide:edit" class="text-lg leading-none"></iconify-icon>Edit</button></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div
+            class="flex items-center justify-between gap-2 mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <label class="inline-flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" id="toDoListDenseSwitch" class="sr-only peer">
+              <span
+                class="block relative w-11 h-6 bg-neutral-200 dark:bg-neutral-600 rounded-full peer-checked:bg-primary-600 after:content-[''] after:absolute after:top-0.5 after:start-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full">
+              </span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Dense</span>
+            </label>
+            <div class="flex items-center gap-4 flex-wrap">
+              <div class="flex items-center gap-2"><span class="text-neutral-500 dark:text-neutral-400 text-sm">Rows per
+                  page:</span><select
+                  class="w-auto border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 rounded bg-white dark:bg-dark-2 text-sm py-1 px-2">
+                  <option>7</option>
+                  <option>25</option>
+                  <option>50</option>
+                </select></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">1–7 of 1000</span>
+              <div class="flex items-center gap-1"><button
+                  class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i
+                    class="ph ph-caret-left text-lg"></i></button><button
+                  class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i
+                    class="ph ph-caret-right text-lg"></i></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Active Project ===== -->
+      <div class="col-span-12">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px]">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 bg-info-50 dark:bg-info-600/10 border border-info-200 dark:border-info-600/20 rounded-full flex items-center justify-center shrink-0">
+                <i class="ph ph-file-text text-info-600 text-2xl dark:text-info-500"></i></div>
+              <div>
+                <h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Active Project</h2><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">This project is currently in
+                  progress, focusing on innovative solutions and collaboration to achieve our goals efficiently.</span>
+              </div>
+            </div>
+            <select
+              class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8">
+              <option>Project 01</option>
+              <option>Project 02</option>
+              <option>Project 03</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5">
+            <div class="bg-success-50 dark:bg-success-600/10 rounded-2xl p-5 h-full">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex items-center gap-3">
+                  <span
+                    class="w-11 h-11 bg-black text-white rounded-full flex items-center justify-center shrink-0 text-xl"><i
+                      class="ph ph-sparkle"></i></span>
+                  <div><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block">Project
+                      Alpho</span>
+                    <h2 class="text-xl font-bold mb-0 text-neutral-500 dark:text-neutral-400">Client: <span
+                        class="text-neutral-900 dark:text-white">Shawn Kennedy</span></h2>
+                  </div>
+                </div>
+                <button type="button" data-dropdown-toggle="ddAp1"
+                  class="shrink-0 text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                    icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                <div id="ddAp1"
+                  class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                  <button type="button"
+                    class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button><button
+                    type="button"
+                    class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">Edit</button>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 mt-3"><i class="ph ph-clock text-primary-600 dark:text-primary-500"></i><span
+                  class="text-primary-600 font-semibold text-sm dark:text-primary-500">10:30 AM</span><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm">In 15 Feb, 2026</span></div>
+            </div>
+            <div class="bg-danger-50 dark:bg-danger-600/10 rounded-2xl p-5 h-full">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex items-center gap-3">
+                  <span
+                    class="w-11 h-11 bg-black text-white rounded-full flex items-center justify-center shrink-0 text-xl"><i
+                      class="ph ph-flower-lotus"></i></span>
+                  <div><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block">Assigned To</span>
+                    <h2 class="text-xl font-bold mb-0 text-neutral-900 dark:text-white">Vaxo Corporation</h2>
+                  </div>
+                </div>
+                <button type="button" data-dropdown-toggle="ddAp2"
+                  class="shrink-0 text-neutral-400 hover:text-neutral-600 dark:hover:text-white"><iconify-icon
+                    icon="entypo:dots-three-vertical" class="text-lg"></iconify-icon></button>
+                <div id="ddAp2"
+                  class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+                  <button type="button"
+                    class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">View</button><button
+                    type="button"
+                    class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-700 hover:text-neutral-900 dark:hover:text-white">Edit</button>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 mt-3"><i class="ph ph-clock text-primary-600 dark:text-primary-500"></i><span
+                  class="text-primary-600 font-semibold text-sm dark:text-primary-500">05:17 PM</span><span
+                  class="text-neutral-500 dark:text-neutral-400 text-sm">In 21 Mar, 2026</span></div>
+            </div>
+          </div>
+
+          <!-- Timeline -->
+          <div class="bg-primary-50 dark:bg-primary-600/10 rounded-2xl p-6">
+            <div class="relative py-2">
+              <div
+                class="absolute left-[10%] right-[10%] top-1/2 h-[3px] bg-neutral-300 dark:bg-neutral-600 rounded-full -translate-y-1/2 z-[1]">
+                <div class="absolute left-0 top-0 h-full bg-primary-600 rounded-full" style="width:25%;"></div>
+              </div>
+              <div class="relative z-[2] grid grid-cols-2 md:grid-cols-5 gap-y-4 md:gap-y-0">
+
+                <div class="grid grid-rows-[1fr_auto_1fr] justify-items-center items-center gap-y-4">
+                  <div class="text-center"><span
+                      class="inline-block shadow-[0_4px_14px_rgba(17,24,39,0.08)] rounded-full px-4 py-1.5 text-xs font-medium text-primary-600 mb-2 bg-white dark:bg-dark-2 dark:text-primary-500">1st
+                      Step</span>
+                    <h2 class="text-[15px] font-semibold m-0 text-neutral-900 dark:text-white">Planning</h2>
+                  </div>
+                  <span
+                    class="w-3 h-3 rounded-full bg-primary-600 border-2 border-white shadow-[0_0_0_3px_rgba(99,102,241,0.15)]"></span>
+                  <span
+                    class="w-[72px] h-[72px] rounded-full flex items-center justify-center text-white font-bold text-[17px]"
+                    style="background:#008198;">0%</span>
+                </div>
+
+                <div class="grid grid-rows-[1fr_auto_1fr] justify-items-center items-center gap-y-4">
+                  <span
+                    class="w-[72px] h-[72px] rounded-full flex items-center justify-center text-white font-bold text-[17px]"
+                    style="background:#ca8a04;">25%</span>
+                  <span
+                    class="w-3 h-3 rounded-full bg-primary-600 border-2 border-white shadow-[0_0_0_3px_rgba(99,102,241,0.15)]"></span>
+                  <div class="text-center"><span
+                      class="inline-block shadow-[0_4px_14px_rgba(17,24,39,0.08)] rounded-full px-4 py-1.5 text-xs font-medium text-primary-600 mb-2 bg-white dark:bg-dark-2 dark:text-primary-500">2nd
+                      Step</span>
+                    <h2 class="text-[15px] font-semibold m-0 text-neutral-900 dark:text-white">Design</h2>
+                  </div>
+                </div>
+
+                <div class="grid grid-rows-[1fr_auto_1fr] justify-items-center items-center gap-y-4">
+                  <div class="text-center"><span
+                      class="inline-block shadow-[0_4px_14px_rgba(17,24,39,0.08)] rounded-full px-4 py-1.5 text-xs font-medium text-primary-600 mb-2 bg-white dark:bg-dark-2 dark:text-primary-500">3rd
+                      Step</span>
+                    <h2 class="text-[15px] font-semibold m-0 text-neutral-900 dark:text-white">Development</h2>
+                  </div>
+                  <span
+                    class="w-3 h-3 rounded-full bg-primary-600 border-2 border-white shadow-[0_0_0_3px_rgba(99,102,241,0.15)]"></span>
+                  <span
+                    class="w-[72px] h-[72px] rounded-full flex items-center justify-center text-white font-bold text-[17px]"
+                    style="background:#188A42;">50%</span>
+                </div>
+
+                <div class="grid grid-rows-[1fr_auto_1fr] justify-items-center items-center gap-y-4">
+                  <span
+                    class="w-[72px] h-[72px] rounded-full flex items-center justify-center text-white font-bold text-[17px]"
+                    style="background:#AC534D;">75%</span>
+                  <span
+                    class="w-3 h-3 rounded-full bg-primary-600 border-2 border-white shadow-[0_0_0_3px_rgba(99,102,241,0.15)]"></span>
+                  <div class="text-center"><span
+                      class="inline-block shadow-[0_4px_14px_rgba(17,24,39,0.08)] rounded-full px-4 py-1.5 text-xs font-medium text-primary-600 mb-2 bg-white dark:bg-dark-2 dark:text-primary-500">4th
+                      Step</span>
+                    <h2 class="text-[15px] font-semibold m-0 text-neutral-900 dark:text-white">Testing</h2>
+                  </div>
+                </div>
+
+                <div class="grid grid-rows-[1fr_auto_1fr] justify-items-center items-center gap-y-4">
+                  <div class="text-center"><span
+                      class="inline-block shadow-[0_4px_14px_rgba(17,24,39,0.08)] rounded-full px-4 py-1.5 text-xs font-medium text-primary-600 mb-2 bg-white dark:bg-dark-2 dark:text-primary-500">5th
+                      Step</span>
+                    <h2 class="text-[15px] font-semibold m-0 text-neutral-900 dark:text-white">Launch</h2>
+                  </div>
+                  <span
+                    class="w-3 h-3 rounded-full bg-primary-600 border-2 border-white shadow-[0_0_0_3px_rgba(99,102,241,0.15)]"></span>
+                  <span
+                    class="w-[72px] h-[72px] rounded-full flex items-center justify-center text-white font-bold text-[17px]"
+                    style="background:#4F46E5;">100%</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 mt-5 flex-wrap">
+            <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Project Total Hours : <span
+                class="text-primary-600 font-bold dark:text-primary-500">384 hrs</span></span>
+            <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Project Hours Left : <span
+                class="text-primary-600 font-bold dark:text-primary-500">144 hrs</span></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer class="d-footer">
+  <div class="flex items-center justify-between gap-3 flex-wrap">
+    <p class="mb-0 text-neutral-600">&copy; 2026 Admina. All Rights Reserved.</p>
+    <p class="mb-0">Made by <span class="text-primary-600 dark:text-primary-600">Admina</span></p>
+  </div>
+</footer>
+</main>
+
+  <!-- jQuery library js -->
+  <script src="assets/js/lib/jquery-3.7.1.min.js"></script>
+  <!-- Apex Chart js -->
+  <script src="assets/js/lib/apexcharts.min.js"></script>
+  <!-- Data Table js -->
+  <script src="assets/js/lib/simple-datatables.min.js"></script>
+  <!-- Iconify Font js -->
+  <script src="assets/js/lib/iconify-icon.min.js"></script>
+  <!-- Iconify offline bundle (registers all used icons locally, no API/CDN) -->
+  <script src="assets/js/lib/iconify-bundle.js"></script>
+  <!-- jQuery UI js -->
+  <script src="assets/js/lib/jquery-ui.min.js"></script>
+  <!-- Vector Map js -->
+  <script src="assets/js/lib/jquery-jvectormap-2.0.5.min.js"></script>
+  <script src="assets/js/lib/jquery-jvectormap-world-mill-en.js"></script>
+  <!-- Popup js -->
+  <script src="assets/js/lib/magnifc-popup.min.js"></script>
+  <!-- Slick Slider js -->
+  <script src="assets/js/lib/slick.min.js"></script>
+  <!-- prism js -->
+  <script src="assets/js/lib/prism.js"></script>
+  <!-- file upload js -->
+  <script src="assets/js/lib/file-upload.js"></script>
+  <!-- audio player -->
+  <script src="assets/js/lib/audioplayer.js"></script>
+  
+  <script src="assets/js/flowbite.min.js"></script>
+  <!-- main js -->
+  <script src="assets/js/app.js"></script>
+
+<script src="assets/js/homeEightChart.js"></script>
+
+</body>
+
+</html>
