@@ -11,14 +11,14 @@
   <div class="w-64 bg-slate-800 text-white flex flex-col">
     <div class="p-4 text-xl font-bold border-b border-slate-700">SIAKAD-KAMPUS</div>
     <nav class="flex-1 p-4 space-y-2">
-      <a href="#" class="block px-4 py-2 rounded bg-slate-700 text-white">
-        Manajemen Wisuda</a>
+      <a href="dashboard.php" class="block px-4 py-2 rounded bg-slate-700 text-white">
+        Manajemen Gedung</a>
       <!-- Link modul lain nantinya -->
     </nav>
   </div>
   <div class="flex-1 flex flex-col overflow-y-auto">
     <header class="bg-white shadow-sm h-16 flex items-center px-6 justify-between">
-      <span class="font-semibold text-gray-700">Dashboard / Modul Wisuda</span>
+      <span class="font-semibold text-gray-700">Dashboard</span>
       <span class="text-sm text-gray-500">Administrator</span>
     </header>
     <main class="p-6 flex-1">
