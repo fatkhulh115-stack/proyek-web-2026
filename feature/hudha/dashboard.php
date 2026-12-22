@@ -1,4 +1,6 @@
 <?php
+// Autentikasi & RBAC simulasi lokal
+require_once 'auth.php';
 // Konfigurasi koneksi database
 require_once 'config/database.php';
 
@@ -22,13 +24,28 @@ function sendJsonResponse(int $statusCode, array $payload): void
     exit;
 }
 
+$user = user_login();
+// Matriks RBAC Kategori Data Master (Manajemen Gedung):
+// Guest = Read, Mahasiswa = Read, Dosen = Read, Admin = Full CRUD
+$boleh_kelola = punya_role(['admin']);
+
 $error = null;
 $successMessages = [
     'added'   => 'Data gedung berhasil ditambahkan.',
     'updated' => 'Data gedung berhasil diperbarui.',
     'deleted' => 'Data gedung berhasil dihapus.',
 ];
-$success = $successMessages[$_GET['success'] ?? ''] ?? null;
+
+// Ambil notifikasi flash dari session autentikasi agar tampil di area notifikasi atas tabel
+$sessionAuthError = $_SESSION['auth_error'] ?? null;
+unset($_SESSION['auth_error']);
+if ($sessionAuthError !== null) {
+    $error = $sessionAuthError;
+}
+
+$sessionSuccess = $_SESSION['success'] ?? null;
+unset($_SESSION['success']);
+$success = $sessionSuccess ?? ($successMessages[$_GET['success'] ?? ''] ?? null);
 
 $contentType = strtolower($_SERVER['CONTENT_TYPE'] ?? '');
 $isJsonBody = strpos($contentType, 'application/json') !== false;
@@ -47,150 +64,169 @@ $isAjaxRequest = strtolower($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '') === 'xmlhtt
     || $isJsonBody
     || ((string) ($postData['_ajax'] ?? '') === '1');
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $action = trim((string) ($postData['action'] ?? 'save'));
-    $id     = trim((string) ($postData['id'] ?? ''));
-    $statusCode = 200;
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && !isset($postData['auth_aksi'])) {
+    // Proteksi RBAC di sisi server
+    if (!$user) {
+        $error = 'Silakan login terlebih dahulu.';
+        if ($isAjaxRequest) {
+            sendJsonResponse(401, [
+                'success' => false,
+                'message' => $error,
+            ]);
+        }
+    } elseif (!$boleh_kelola) {
+        $error = "Akses ditolak: role '" . $user['role'] . "' tidak berhak mengubah data gedung.";
+        if ($isAjaxRequest) {
+            sendJsonResponse(403, [
+                'success' => false,
+                'message' => $error,
+            ]);
+        }
+    } else {
+        $action = trim((string) ($postData['action'] ?? 'save'));
+        $id     = trim((string) ($postData['id'] ?? ''));
+        $statusCode = 200;
 
-    try {
-        if ($action === 'delete') {
-            if (!ctype_digit($id) || (int) $id < 1) {
-                throw new InvalidArgumentException('ID gedung tidak valid.');
-            }
-
-            $stmt = $db->prepare('DELETE FROM gedung WHERE id = :id');
-            $stmt->execute([':id' => (int) $id]);
-
-            if ($stmt->rowCount() === 0) {
-                throw new RuntimeException('Data gedung tidak ditemukan atau sudah dihapus.');
-            }
-
-            $successKey = 'deleted';
-        } elseif ($action === 'save') {
-            $kode_gedung = trim((string) ($postData['kode_gedung'] ?? ''));
-            $nama_gedung = trim((string) ($postData['nama_gedung'] ?? ''));
-            $rawLantai   = $postData['jumlah_lantai'] ?? 1;
-            $status      = trim((string) ($postData['status'] ?? 'aktif'));
-
-            if ($kode_gedung === '' || $nama_gedung === '') {
-                throw new InvalidArgumentException('Kode gedung dan nama gedung wajib diisi.');
-            }
-
-            if (mb_strlen($kode_gedung) > 10) {
-                throw new InvalidArgumentException('Kode gedung maksimal 10 karakter.');
-            }
-
-            if (mb_strlen($nama_gedung) > 100) {
-                throw new InvalidArgumentException('Nama gedung maksimal 100 karakter.');
-            }
-
-            $jumlah_lantai = filter_var(
-                $rawLantai,
-                FILTER_VALIDATE_INT,
-                ['options' => ['min_range' => 1, 'max_range' => 255]]
-            );
-            if ($jumlah_lantai === false) {
-                throw new InvalidArgumentException('Jumlah lantai harus berupa angka antara 1 hingga 255.');
-            }
-
-            if (!in_array($status, ['aktif', 'nonaktif'], true)) {
-                throw new InvalidArgumentException('Status gedung tidak valid.');
-            }
-
-            if ($id !== '') {
+        try {
+            if ($action === 'delete') {
                 if (!ctype_digit($id) || (int) $id < 1) {
                     throw new InvalidArgumentException('ID gedung tidak valid.');
                 }
 
-                $numericId = (int) $id;
+                $stmt = $db->prepare('DELETE FROM gedung WHERE id = :id');
+                $stmt->execute([':id' => (int) $id]);
 
-                $cekAda = $db->prepare('SELECT id FROM gedung WHERE id = :id LIMIT 1');
-                $cekAda->execute([':id' => $numericId]);
-                if (!$cekAda->fetch()) {
-                    throw new RuntimeException('Data gedung yang akan diperbarui tidak ditemukan.');
+                if ($stmt->rowCount() === 0) {
+                    throw new RuntimeException('Data gedung tidak ditemukan atau sudah dihapus.');
                 }
 
-                $cekDuplikat = $db->prepare('SELECT id FROM gedung WHERE kode_gedung = :kode_gedung AND id != :id LIMIT 1');
-                $cekDuplikat->execute([
-                    ':kode_gedung' => $kode_gedung,
-                    ':id'          => $numericId,
-                ]);
-                if ($cekDuplikat->fetch()) {
-                    throw new InvalidArgumentException("Kode gedung \"$kode_gedung\" sudah digunakan oleh gedung lain.");
+                $successKey = 'deleted';
+            } elseif ($action === 'save') {
+                $kode_gedung = trim((string) ($postData['kode_gedung'] ?? ''));
+                $nama_gedung = trim((string) ($postData['nama_gedung'] ?? ''));
+                $rawLantai   = $postData['jumlah_lantai'] ?? 1;
+                $status      = trim((string) ($postData['status'] ?? 'aktif'));
+
+                if ($kode_gedung === '' || $nama_gedung === '') {
+                    throw new InvalidArgumentException('Kode gedung dan nama gedung wajib diisi.');
                 }
 
-                $stmt = $db->prepare('
-                    UPDATE gedung
-                    SET kode_gedung = :kode_gedung,
-                        nama_gedung = :nama_gedung,
-                        jumlah_lantai = :jumlah_lantai,
-                        status = :status
-                    WHERE id = :id
-                ');
-                $stmt->execute([
-                    ':kode_gedung'   => $kode_gedung,
-                    ':nama_gedung'   => $nama_gedung,
-                    ':jumlah_lantai' => $jumlah_lantai,
-                    ':status'        => $status,
-                    ':id'            => $numericId,
-                ]);
-                $successKey = 'updated';
+                if (mb_strlen($kode_gedung) > 10) {
+                    throw new InvalidArgumentException('Kode gedung maksimal 10 karakter.');
+                }
+
+                if (mb_strlen($nama_gedung) > 100) {
+                    throw new InvalidArgumentException('Nama gedung maksimal 100 karakter.');
+                }
+
+                $jumlah_lantai = filter_var(
+                    $rawLantai,
+                    FILTER_VALIDATE_INT,
+                    ['options' => ['min_range' => 1, 'max_range' => 255]]
+                );
+                if ($jumlah_lantai === false) {
+                    throw new InvalidArgumentException('Jumlah lantai harus berupa angka antara 1 hingga 255.');
+                }
+
+                if (!in_array($status, ['aktif', 'nonaktif'], true)) {
+                    throw new InvalidArgumentException('Status gedung tidak valid.');
+                }
+
+                if ($id !== '') {
+                    if (!ctype_digit($id) || (int) $id < 1) {
+                        throw new InvalidArgumentException('ID gedung tidak valid.');
+                    }
+
+                    $numericId = (int) $id;
+
+                    $cekAda = $db->prepare('SELECT id FROM gedung WHERE id = :id LIMIT 1');
+                    $cekAda->execute([':id' => $numericId]);
+                    if (!$cekAda->fetch()) {
+                        throw new RuntimeException('Data gedung yang akan diperbarui tidak ditemukan.');
+                    }
+
+                    $cekDuplikat = $db->prepare('SELECT id FROM gedung WHERE kode_gedung = :kode_gedung AND id != :id LIMIT 1');
+                    $cekDuplikat->execute([
+                        ':kode_gedung' => $kode_gedung,
+                        ':id'          => $numericId,
+                    ]);
+                    if ($cekDuplikat->fetch()) {
+                        throw new InvalidArgumentException("Kode gedung \"$kode_gedung\" sudah digunakan oleh gedung lain.");
+                    }
+
+                    $stmt = $db->prepare('
+                        UPDATE gedung
+                        SET kode_gedung = :kode_gedung,
+                            nama_gedung = :nama_gedung,
+                            jumlah_lantai = :jumlah_lantai,
+                            status = :status
+                        WHERE id = :id
+                    ');
+                    $stmt->execute([
+                        ':kode_gedung'   => $kode_gedung,
+                        ':nama_gedung'   => $nama_gedung,
+                        ':jumlah_lantai' => $jumlah_lantai,
+                        ':status'        => $status,
+                        ':id'            => $numericId,
+                    ]);
+                    $successKey = 'updated';
+                } else {
+                    $cekDuplikat = $db->prepare('SELECT id FROM gedung WHERE kode_gedung = :kode_gedung LIMIT 1');
+                    $cekDuplikat->execute([':kode_gedung' => $kode_gedung]);
+                    if ($cekDuplikat->fetch()) {
+                        throw new InvalidArgumentException("Kode gedung \"$kode_gedung\" sudah terdaftar.");
+                    }
+
+                    $stmt = $db->prepare('
+                        INSERT INTO gedung (kode_gedung, nama_gedung, jumlah_lantai, status)
+                        VALUES (:kode_gedung, :nama_gedung, :jumlah_lantai, :status)
+                    ');
+                    $stmt->execute([
+                        ':kode_gedung'   => $kode_gedung,
+                        ':nama_gedung'   => $nama_gedung,
+                        ':jumlah_lantai' => $jumlah_lantai,
+                        ':status'        => $status,
+                    ]);
+                    $successKey = 'added';
+                }
             } else {
-                $cekDuplikat = $db->prepare('SELECT id FROM gedung WHERE kode_gedung = :kode_gedung LIMIT 1');
-                $cekDuplikat->execute([':kode_gedung' => $kode_gedung]);
-                if ($cekDuplikat->fetch()) {
-                    throw new InvalidArgumentException("Kode gedung \"$kode_gedung\" sudah terdaftar.");
-                }
-
-                $stmt = $db->prepare('
-                    INSERT INTO gedung (kode_gedung, nama_gedung, jumlah_lantai, status)
-                    VALUES (:kode_gedung, :nama_gedung, :jumlah_lantai, :status)
-                ');
-                $stmt->execute([
-                    ':kode_gedung'   => $kode_gedung,
-                    ':nama_gedung'   => $nama_gedung,
-                    ':jumlah_lantai' => $jumlah_lantai,
-                    ':status'        => $status,
-                ]);
-                $successKey = 'added';
+                throw new InvalidArgumentException('Aksi permintaan tidak valid.');
             }
-        } else {
-            throw new InvalidArgumentException('Aksi permintaan tidak valid.');
+
+            if ($isAjaxRequest) {
+                sendJsonResponse(200, [
+                    'success'    => true,
+                    'successKey' => $successKey,
+                    'message'    => $successMessages[$successKey],
+                    'data'       => fetchAllGedung($db),
+                ]);
+            }
+
+            header('Location: ' . basename($_SERVER['PHP_SELF']) . '?success=' . $successKey);
+            exit;
+        } catch (InvalidArgumentException | RuntimeException $e) {
+            $error = $e->getMessage();
+            $statusCode = 422;
+        } catch (PDOException $e) {
+            $mysqlErrorCode = (int) ($e->errorInfo[1] ?? 0);
+            if ($mysqlErrorCode === 1062) {
+                $error = 'Kode gedung sudah digunakan. Silakan gunakan kode lain.';
+                $statusCode = 422;
+            } elseif ($mysqlErrorCode === 1451) {
+                $error = 'Data gedung tidak dapat dihapus karena masih digunakan oleh data lain.';
+                $statusCode = 409;
+            } else {
+                $error = 'Gagal memproses data gedung: ' . $e->getMessage();
+                $statusCode = 500;
+            }
         }
 
         if ($isAjaxRequest) {
-            sendJsonResponse(200, [
-                'success'    => true,
-                'successKey' => $successKey,
-                'message'    => $successMessages[$successKey],
-                'data'       => fetchAllGedung($db),
+            sendJsonResponse($statusCode, [
+                'success' => false,
+                'message' => $error,
             ]);
         }
-
-        header('Location: ' . basename($_SERVER['PHP_SELF']) . '?success=' . $successKey);
-        exit;
-    } catch (InvalidArgumentException | RuntimeException $e) {
-        $error = $e->getMessage();
-        $statusCode = 422;
-    } catch (PDOException $e) {
-        $mysqlErrorCode = (int) ($e->errorInfo[1] ?? 0);
-        if ($mysqlErrorCode === 1062) {
-            $error = 'Kode gedung sudah digunakan. Silakan gunakan kode lain.';
-            $statusCode = 422;
-        } elseif ($mysqlErrorCode === 1451) {
-            $error = 'Data gedung tidak dapat dihapus karena masih digunakan oleh data lain.';
-            $statusCode = 409;
-        } else {
-            $error = 'Gagal memproses data gedung: ' . $e->getMessage();
-            $statusCode = 500;
-        }
-    }
-
-    if ($isAjaxRequest) {
-        sendJsonResponse($statusCode, [
-            'success' => false,
-            'message' => $error,
-        ]);
     }
 }
 
@@ -208,15 +244,24 @@ include 'includes/header.php';
 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
     <div>
         <h1 class="text-2xl font-bold text-slate-800">Data Gedung</h1>
-        <p class="text-sm text-gray-600 mt-1">Kelola data gedung, jumlah lantai, dan status operasional kampus.</p>
+        <p class="text-sm text-gray-600 mt-1">
+            Kelola data gedung, jumlah lantai, dan status operasional kampus.
+            <?php if (!$boleh_kelola): ?>
+                <span class="inline-block ml-1 text-xs font-medium text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded">
+                    Mode hanya lihat<?= $user ? ' (role: ' . htmlspecialchars($user['role'], ENT_QUOTES, 'UTF-8') . ')' : ' — login sebagai Admin untuk mengelola data' ?>
+                </span>
+            <?php endif; ?>
+        </p>
     </div>
-    <button type="button" onclick="bukaModalTambah()"
-        class="inline-flex items-center justify-center gap-2 bg-blue-600 text-white px-4 py-2.5 rounded-lg text-sm font-medium shadow-sm hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1 transition">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-        </svg>
-        <span>Tambah Data</span>
-    </button>
+    <?php if ($boleh_kelola): ?>
+        <button type="button" onclick="bukaModalTambah()"
+            class="inline-flex items-center justify-center gap-2 bg-blue-600 text-white px-4 py-2.5 rounded-lg text-sm font-medium shadow-sm hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+            </svg>
+            <span>Tambah Data</span>
+        </button>
+    <?php endif; ?>
 </div>
 
 <!-- Area Notifikasi Sukses / Gagal di Atas Tabel Data -->
@@ -316,16 +361,20 @@ include 'includes/header.php';
                             <?= htmlspecialchars((string) $row['created_at'], ENT_QUOTES, 'UTF-8') ?>
                         </td>
                         <td class="px-4 py-3.5 text-right whitespace-nowrap">
-                            <button type="button"
-                                onclick='bukaModalEdit(<?= json_encode($row, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>)'
-                                class="inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-blue-700 bg-blue-50 rounded-md hover:bg-blue-100 transition">
-                                Edit
-                            </button>
-                            <button type="button"
-                                onclick='bukaModalHapus(<?= json_encode($row, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>)'
-                                class="inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-red-700 bg-red-50 rounded-md hover:bg-red-100 transition ml-1.5">
-                                Hapus
-                            </button>
+                            <?php if ($boleh_kelola): ?>
+                                <button type="button"
+                                    onclick='bukaModalEdit(<?= json_encode($row, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>)'
+                                    class="inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-blue-700 bg-blue-50 rounded-md hover:bg-blue-100 transition">
+                                    Edit
+                                </button>
+                                <button type="button"
+                                    onclick='bukaModalHapus(<?= json_encode($row, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>)'
+                                    class="inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-red-700 bg-red-50 rounded-md hover:bg-red-100 transition ml-1.5">
+                                    Hapus
+                                </button>
+                            <?php else: ?>
+                                <span class="text-xs text-gray-400">Hanya lihat</span>
+                            <?php endif; ?>
                         </td>
                     </tr>
                     <?php endforeach; ?>
@@ -339,7 +388,8 @@ include 'includes/header.php';
     </div>
 </div>
 
-<!-- MODAL TAMBAH / EDIT DATA -->
+<?php if ($boleh_kelola): ?>
+<!-- MODAL TAMBAH / EDIT DATA (hanya dirender jika berhak mengelola) -->
 <div id="modalForm" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50 p-4" role="dialog" aria-modal="true" aria-labelledby="modalJudul">
     <div class="bg-white rounded-xl shadow-xl w-full max-w-md p-6">
         <div class="flex justify-between items-center border-b border-gray-200 pb-3 mb-4">
@@ -397,7 +447,7 @@ include 'includes/header.php';
     </div>
 </div>
 
-<!-- MODAL KONFIRMASI HAPUS -->
+<!-- MODAL KONFIRMASI HAPUS (hanya dirender jika berhak mengelola) -->
 <div id="modalDelete" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50 p-4" role="dialog" aria-modal="true" aria-labelledby="deleteModalTitle">
     <div class="bg-white rounded-xl shadow-xl w-full max-w-sm p-6">
         <div class="flex items-start gap-3 mb-4">
@@ -431,9 +481,11 @@ include 'includes/header.php';
         </form>
     </div>
 </div>
+<?php endif; ?>
 
 <script>
 let gedungData = <?= json_encode($listData, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE) ?>;
+const bolehKelola = <?= json_encode($boleh_kelola) ?>;
 let notificationTimer = null;
 
 const notificationArea = document.getElementById('notificationArea');
@@ -526,11 +578,13 @@ function showNotification(type, message) {
 }
 
 function showModalAlert(message) {
+    if (!modalAlert) return;
     modalAlert.textContent = message;
     modalAlert.classList.remove('hidden');
 }
 
 function hideModalAlert() {
+    if (!modalAlert) return;
     modalAlert.textContent = '';
     modalAlert.classList.add('hidden');
 }
@@ -607,19 +661,27 @@ function renderTable() {
         const tdAksi = document.createElement('td');
         tdAksi.className = 'px-4 py-3.5 text-right whitespace-nowrap';
 
-        const editBtn = document.createElement('button');
-        editBtn.type = 'button';
-        editBtn.className = 'inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-blue-700 bg-blue-50 rounded-md hover:bg-blue-100 transition';
-        editBtn.textContent = 'Edit';
-        editBtn.addEventListener('click', () => bukaModalEdit(row));
+        if (bolehKelola) {
+            const editBtn = document.createElement('button');
+            editBtn.type = 'button';
+            editBtn.className = 'inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-blue-700 bg-blue-50 rounded-md hover:bg-blue-100 transition';
+            editBtn.textContent = 'Edit';
+            editBtn.addEventListener('click', () => bukaModalEdit(row));
 
-        const deleteBtn = document.createElement('button');
-        deleteBtn.type = 'button';
-        deleteBtn.className = 'inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-red-700 bg-red-50 rounded-md hover:bg-red-100 transition ml-1.5';
-        deleteBtn.textContent = 'Hapus';
-        deleteBtn.addEventListener('click', () => bukaModalHapus(row));
+            const deleteBtn = document.createElement('button');
+            deleteBtn.type = 'button';
+            deleteBtn.className = 'inline-flex items-center px-2.5 py-1.5 text-xs font-medium text-red-700 bg-red-50 rounded-md hover:bg-red-100 transition ml-1.5';
+            deleteBtn.textContent = 'Hapus';
+            deleteBtn.addEventListener('click', () => bukaModalHapus(row));
 
-        tdAksi.append(editBtn, deleteBtn);
+            tdAksi.append(editBtn, deleteBtn);
+        } else {
+            const readOnlyLabel = document.createElement('span');
+            readOnlyLabel.className = 'text-xs text-gray-400';
+            readOnlyLabel.textContent = 'Hanya lihat';
+            tdAksi.appendChild(readOnlyLabel);
+        }
+
         tr.append(tdNo, tdId, tdKode, tdNama, tdLantai, tdStatus, tdCreated, tdAksi);
         fragment.appendChild(tr);
     });
@@ -676,29 +738,34 @@ async function postDataDenganJS(form, submitButton, loadingText, defaultText, op
     }
 }
 
-gedungForm.addEventListener('submit', function (event) {
-    event.preventDefault();
-    hideModalAlert();
-
-    postDataDenganJS(this, btnSimpan, 'Menyimpan...', 'Simpan', {
-        onSuccess: () => tutupModal(),
-        onError: (message) => showModalAlert(message),
-    });
-});
-
-deleteForm.addEventListener('submit', function (event) {
-    event.preventDefault();
-
-    postDataDenganJS(this, btnHapusConfirm, 'Menghapus...', 'Ya, Hapus', {
-        onSuccess: () => tutupModalHapus(),
-        onError: () => tutupModalHapus(),
-    });
-});
-
 searchInput.addEventListener('input', renderTable);
 statusFilter.addEventListener('change', renderTable);
 
+if (gedungForm) {
+    gedungForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        hideModalAlert();
+
+        postDataDenganJS(this, btnSimpan, 'Menyimpan...', 'Simpan', {
+            onSuccess: () => tutupModal(),
+            onError: (message) => showModalAlert(message),
+        });
+    });
+}
+
+if (deleteForm) {
+    deleteForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        postDataDenganJS(this, btnHapusConfirm, 'Menghapus...', 'Ya, Hapus', {
+            onSuccess: () => tutupModalHapus(),
+            onError: () => tutupModalHapus(),
+        });
+    });
+}
+
 function bukaModalTambah() {
+    if (!modal) return;
     hideModalAlert();
     modalJudul.textContent = 'Tambah Data Gedung';
     inputId.value = '';
@@ -713,6 +780,7 @@ function bukaModalTambah() {
 }
 
 function bukaModalEdit(data) {
+    if (!modal) return;
     hideModalAlert();
     modalJudul.textContent = 'Edit Data Gedung';
     inputId.value = data.id;
@@ -727,12 +795,14 @@ function bukaModalEdit(data) {
 }
 
 function tutupModal() {
+    if (!modal) return;
     modal.classList.add('hidden');
     modal.classList.remove('flex');
     hideModalAlert();
 }
 
 function bukaModalHapus(data) {
+    if (!modalDelete) return;
     deleteInputId.value = data.id;
     deleteModalMessage.textContent = `Apakah Anda yakin ingin menghapus gedung "${data.nama_gedung}" (${data.kode_gedung})?`;
 
@@ -741,29 +811,34 @@ function bukaModalHapus(data) {
 }
 
 function tutupModalHapus() {
+    if (!modalDelete) return;
     modalDelete.classList.add('hidden');
     modalDelete.classList.remove('flex');
     deleteInputId.value = '';
 }
 
-modal.addEventListener('click', (event) => {
-    if (event.target === modal) {
-        tutupModal();
-    }
-});
+if (modal) {
+    modal.addEventListener('click', (event) => {
+        if (event.target === modal) {
+            tutupModal();
+        }
+    });
+}
 
-modalDelete.addEventListener('click', (event) => {
-    if (event.target === modalDelete) {
-        tutupModalHapus();
-    }
-});
+if (modalDelete) {
+    modalDelete.addEventListener('click', (event) => {
+        if (event.target === modalDelete) {
+            tutupModalHapus();
+        }
+    });
+}
 
 document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') {
-        if (!modal.classList.contains('hidden')) {
+        if (modal && !modal.classList.contains('hidden')) {
             tutupModal();
         }
-        if (!modalDelete.classList.contains('hidden')) {
+        if (modalDelete && !modalDelete.classList.contains('hidden')) {
             tutupModalHapus();
         }
     }
